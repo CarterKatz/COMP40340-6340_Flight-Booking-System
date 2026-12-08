@@ -72,7 +72,7 @@ def reset():
         conn.execute(
             "TRUNCATE booking_passengers, bookings, hold_legs, holds, idempotency_keys"
         )
-        conn.execute("UPDATE flights SET seats_sold = 0 WHERE seats_sold <> 0")
+        conn.execute("UPDATE flight_inventory SET seats_sold = 0 WHERE seats_sold <> 0")
     return {"status": "reset"}
 
 

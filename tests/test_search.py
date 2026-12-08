@@ -38,6 +38,7 @@ def airline(monkeypatch, search_database):
                 pool = TestConnections(conn)
                 with pool.connection() as setup:
                     setup.execute(ddl)
+                    setup.execute((root / "db/02_catalog_access.sql").read_text())
                 monkeypatch.setenv("DATABASE_URL", dsn)
                 monkeypatch.setenv("API_KEY", "search-test-key")
                 main = importlib.import_module("app.main")
@@ -516,3 +517,78 @@ def test_sql_selection_small_sets_and_exact_limit(airline, count):
     for i in range(count):
         airline.flight(f"A{i:02}", "BOI", "JFK", "2027-03-15T14:00Z", "2027-03-15T19:00Z")
     assert [r["itinerary_id"] for r in selected(airline)] == [f"A{i:02}" for i in range(count)]
+
+
+def test_catalog_access_migration_is_additive_and_repeatable(airline):
+    connection_schedule(airline)
+    airline.hold(["B", "C"], 2)
+    migration = (Path(__file__).resolve().parents[1] / "db/02_catalog_access.sql").read_text()
+    before = available(airline)
+    with airline.pool.connection() as conn:
+        for _ in range(2):
+            conn.execute(migration)
+        assert conn.execute("SELECT COUNT(*) AS n FROM holds").fetchone()["n"] == 1
+        assert conn.execute("SELECT COUNT(*) AS n FROM flights").fetchone()["n"] == 4
+        columns = conn.execute("SELECT * FROM catalog_flights LIMIT 1").fetchone()
+        assert "seats_sold" not in columns
+    assert available(airline) == before
+
+
+def test_inventory_view_preserves_underlying_row_locks(airline):
+    import psycopg
+    schedule(airline)
+    with airline.pool.connection() as conn:
+        schema = conn.execute("SELECT current_schema() AS name").fetchone()["name"]
+        conn.execute("SELECT flight_id FROM flight_inventory WHERE flight_id = 'B' FOR UPDATE")
+        # A distinct connection tries to update the same underlying flight row.
+        # Failure here means the lock is shared, not a second writable inventory.
+        with psycopg.connect(
+            os.environ["SEARCH_TEST_DATABASE_URL"], connect_timeout=3,
+            options=f"-c search_path={schema} -c lock_timeout=200 -c statement_timeout=2000",
+        ) as rival:
+            with pytest.raises(psycopg.errors.LockNotAvailable):
+                rival.execute("UPDATE flights SET seats_sold = seats_sold + 1 WHERE flight_id = 'B'")
+    with airline.pool.connection() as conn:
+        conn.execute("UPDATE flight_inventory SET seats_sold = seats_sold + 1 WHERE flight_id = 'B'")
+        assert conn.execute("SELECT seats_sold FROM flights WHERE flight_id = 'B'").fetchone()["seats_sold"] == 4
+
+
+def test_endpoints_work_with_separate_catalog_and_inventory(airline):
+    """Prove endpoints no longer require the combined flights relation."""
+    connection_schedule(airline)
+    with airline.pool.connection() as conn:
+        conn.execute("""
+            CREATE TABLE catalog_store AS SELECT * FROM catalog_flights;
+            ALTER TABLE catalog_store ADD PRIMARY KEY (flight_id);
+            CREATE TABLE inventory_store (
+                flight_id TEXT PRIMARY KEY,
+                capacity INTEGER NOT NULL,
+                seats_sold INTEGER NOT NULL CHECK (seats_sold BETWEEN 0 AND capacity)
+            );
+            INSERT INTO inventory_store SELECT * FROM flight_inventory;
+            ALTER TABLE hold_legs DROP CONSTRAINT hold_legs_flight_id_fkey;
+            ALTER TABLE hold_legs ADD CONSTRAINT hold_legs_flight_id_fkey
+                FOREIGN KEY (flight_id) REFERENCES inventory_store (flight_id);
+            CREATE OR REPLACE VIEW catalog_flights AS SELECT * FROM catalog_store;
+            CREATE OR REPLACE VIEW flight_inventory AS SELECT * FROM inventory_store;
+            DROP TABLE flights;
+        """)
+    rows = {r["itinerary_id"]: r for r in airline.search()}
+    assert rows["B+C"]["seats_available"] == 6
+    response = airline.client.post("/holds", json={"itinerary_id": "B+C", "passengers": 2})
+    assert response.status_code == 201, response.text
+    assert {r["itinerary_id"]: r for r in airline.search()}["B+C"]["seats_available"] == 4
+    booked = airline.client.post("/bookings", json=dict(
+        hold_id=response.json()["hold_id"], passengers=[{"name": "Ada"}, {"name": "Lee"}],
+        payment_token="tok_ok_test", idempotency_key="separate-stores",
+    ))
+    assert booked.status_code == 201, booked.text
+    bid = booked.json()["booking_id"]
+    assert airline.client.get(f"/bookings/{bid}").json() == booked.json()
+    assert airline.client.get("/admin/stats").json()["seats_sold"] == 2
+    assert airline.client.get("/admin/flights/C").json()["seats_sold"] == 6
+    assert airline.client.get("/admin/bookings").json()["total"] == 1
+    assert airline.client.delete(f"/bookings/{bid}").status_code == 200
+    assert {r["itinerary_id"]: r for r in airline.search()}["B+C"]["seats_available"] == 6
+    assert airline.client.post("/admin/reset").status_code == 200
+    assert airline.client.get("/admin/flights/C").json()["seats_available"] == 10

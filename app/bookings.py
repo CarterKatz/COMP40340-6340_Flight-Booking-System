@@ -78,7 +78,7 @@ def book(conn, body: BookingRequest) -> tuple[int, dict]:
         return failure(410, "hold_gone", f"no hold {body.hold_id!r}")
 
     conn.execute(
-        "SELECT flight_id FROM flights WHERE flight_id = ANY(%s) "
+        "SELECT flight_id FROM flight_inventory WHERE flight_id = ANY(%s) "
         "ORDER BY flight_id FOR UPDATE",
         (flight_ids,),
     )
@@ -112,7 +112,7 @@ def book(conn, body: BookingRequest) -> tuple[int, dict]:
         (body.hold_id,),
     )
     conn.execute(
-        "UPDATE flights SET seats_sold = seats_sold + %s WHERE flight_id = ANY(%s)",
+        "UPDATE flight_inventory SET seats_sold = seats_sold + %s WHERE flight_id = ANY(%s)",
         (hold["passengers"], flight_ids),
     )
     booking_id = "b_" + secrets.token_hex(8)
@@ -194,7 +194,7 @@ def cancel_booking(booking_id: str):
             raise ApiError(404, "unknown_booking", f"no booking {booking_id!r}")
 
         conn.execute(
-            "SELECT flight_id FROM flights WHERE flight_id = ANY(%s) "
+            "SELECT flight_id FROM flight_inventory WHERE flight_id = ANY(%s) "
             "ORDER BY flight_id FOR UPDATE",
             (flight_ids,),
         )
@@ -217,7 +217,7 @@ def cancel_booking(booking_id: str):
                 (booking_id,),
             )
             conn.execute(
-                "UPDATE flights SET seats_sold = seats_sold - %s WHERE flight_id = ANY(%s)",
+                "UPDATE flight_inventory SET seats_sold = seats_sold - %s WHERE flight_id = ANY(%s)",
                 (booking["passengers"], flight_ids),
             )
 

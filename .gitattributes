@@ -1,2 +1,5 @@
 * text=auto eol=lf
 *.png binary
+*.jpg binary
+# Preserve measured evidence byte-for-byte so archived SHA-256 hashes survive Git.
+experiments/results/** -text

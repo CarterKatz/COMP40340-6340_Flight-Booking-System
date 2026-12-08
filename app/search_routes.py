@@ -13,10 +13,12 @@ CONNECTION_COST_CENTS = 8700
 
 
 ROUTES_SQL = """
-WITH first_legs AS (
+WITH first_legs AS MATERIALIZED (
     SELECT flight_id, origin, destination, scheduled_departure,
-           scheduled_arrival, base_fare_cents
-    FROM flights
+           scheduled_arrival, base_fare_cents,
+           scheduled_arrival + INTERVAL '45 minutes' AS connection_start,
+           scheduled_arrival + INTERVAL '240 minutes' AS connection_end
+    FROM catalog_flights
     WHERE origin = %(origin)s AND origin_local_date = %(day)s
 )
 SELECT first.flight_id AS itinerary_id,
@@ -40,12 +42,14 @@ FROM first_legs first
 JOIN LATERAL (
     SELECT flight_id, scheduled_departure, scheduled_arrival, base_fare_cents,
            destination
-    FROM flights
+    FROM catalog_flights
     WHERE origin = first.destination
       AND destination = %(destination)s
       AND scheduled_departure
-          BETWEEN first.scheduled_arrival + INTERVAL '45 minutes'
-              AND first.scheduled_arrival + INTERVAL '240 minutes'
+          BETWEEN first.connection_start AND first.connection_end
+    -- Compute bounds in the materialized first-leg set. Foreign tables can
+    -- then send timestamp parameters to their indexed remote lookup, instead
+    -- of fetching every matching airport pair before filtering times locally.
     -- Keep this a per-first-leg lookup. Pulling it into a global join can
     -- choose a year-wide scan when connection cardinality is overestimated.
     OFFSET 0
@@ -84,7 +88,7 @@ INVENTORY_CTES = "WITH routes AS (" + ROUTES_SQL + """
     SELECT f.flight_id, f.capacity, f.seats_sold,
            COALESCE(h.seats_held, 0) AS seats_held,
            f.capacity - f.seats_sold - COALESCE(h.seats_held, 0) AS seats_available
-    FROM flights f
+    FROM flight_inventory f
     LEFT JOIN held h ON h.flight_id = f.flight_id
     -- A scalar ID array exposes a small key lookup instead of a join whose
     -- overestimated cardinality can cause a full-catalog hash/sequence scan.
