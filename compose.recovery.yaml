@@ -1,0 +1,14 @@
+# Overlay: independent recovery ports; use a fresh -p flight-recovery-* per trial.
+services:
+  primary:
+    ports: !override ["127.0.0.1:55543:5432"]
+  standby:
+    ports: !override ["127.0.0.1:55544:5432"]
+  catalog1:
+    ports: !override ["127.0.0.1:55545:5432"]
+  catalog2:
+    ports: !override ["127.0.0.1:55546:5432"]
+  app:
+    ports: !override ["127.0.0.1:18581:8080"]
+  catalog-setup:
+    volumes: !override ["./data/project3/recovery-catalog:/catalog"]

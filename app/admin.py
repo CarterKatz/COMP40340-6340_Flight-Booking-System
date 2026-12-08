@@ -8,6 +8,7 @@ from app.bookings import BOOKING_SELECT, booking_json
 from app.db import pool
 from app.errors import ApiError
 from app.holds import seat_counts
+from app.restart import record_restart
 
 router = APIRouter(prefix="/admin")
 
@@ -78,5 +79,6 @@ def reset():
 
 @router.post("/restart")
 async def restart():
+    record_restart()
     asyncio.get_running_loop().call_later(0.3, os._exit, 1)
     return JSONResponse({"status": "restarting"}, status_code=202)

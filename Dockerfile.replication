@@ -1,0 +1,5 @@
+FROM postgres:17
+COPY deploy/replication /opt/flight-replication
+RUN sed -i 's/\r$//' /opt/flight-replication/*.sh \
+    && chmod 755 /opt/flight-replication/*.sh \
+    && cp /opt/flight-replication/primary-init.sh /docker-entrypoint-initdb.d/10-replication.sh

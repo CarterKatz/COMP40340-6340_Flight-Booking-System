@@ -217,10 +217,11 @@ def test_authentication(airline, authorization):
     assert "Server-Timing" in response.headers
 
 
-def test_restart_endpoint_schedules_process_exit(airline, monkeypatch):
+def test_restart_endpoint_schedules_process_exit(airline, monkeypatch, tmp_path):
     import app.admin
 
     exit_codes = []
+    monkeypatch.setenv("RESTART_STATE_FILE", str(tmp_path / "restart-until"))
     monkeypatch.setattr(app.admin.os, "_exit", exit_codes.append)
     response = airline.client.post("/admin/restart")
     assert response.status_code == 202

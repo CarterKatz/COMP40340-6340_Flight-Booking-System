@@ -11,6 +11,7 @@ from app.holds import router as holds_router
 from app.bookings import router as bookings_router
 from app.admin import router as admin_router
 from app.search import router as search_router
+from app.restart import wait_after_restart
 
 BOOT_ID = uuid.uuid4().hex
 EXPECTED_AUTH = f"Bearer {os.environ['API_KEY']}".encode()
@@ -18,6 +19,7 @@ EXPECTED_AUTH = f"Bearer {os.environ['API_KEY']}".encode()
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    await wait_after_restart()
     pool.open(wait=True)
     yield
     pool.close()
