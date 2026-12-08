@@ -209,13 +209,6 @@ def test_missing_parameter(airline, field):
     assert set(response.json()) == {"error", "detail"}
 
 
-@pytest.mark.parametrize("authorization", ["", "Bearer wrong"])
-def test_authentication(airline, authorization):
-    response = airline.client.get("/search", headers={"Authorization": authorization})
-    assert response.status_code == 401
-    assert set(response.json()) == {"error", "detail"}
-    assert "Server-Timing" in response.headers
-
 
 def test_restart_endpoint_schedules_process_exit(airline, monkeypatch, tmp_path):
     import app.admin

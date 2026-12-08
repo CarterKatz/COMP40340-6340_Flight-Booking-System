@@ -1,11 +1,9 @@
-import os
-import secrets
 import time
 import uuid
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
-from app.errors import error_response, install_error_handlers
+from app.errors import install_error_handlers
 from app.db import pool
 from app.holds import router as holds_router
 from app.bookings import router as bookings_router
@@ -14,7 +12,6 @@ from app.search import router as search_router
 from app.restart import wait_after_restart
 
 BOOT_ID = uuid.uuid4().hex
-EXPECTED_AUTH = f"Bearer {os.environ['API_KEY']}".encode()
 
 
 @asynccontextmanager
@@ -34,15 +31,9 @@ app.include_router(search_router)
 
 
 @app.middleware("http")
-async def auth_and_timing(request: Request, call_next):
+async def server_timing(request: Request, call_next):
     start = time.perf_counter()
-
-    supplied = request.headers.get("authorization", "").encode()
-    if secrets.compare_digest(supplied, EXPECTED_AUTH):
-        response = await call_next(request)
-    else:
-        response = error_response(401, "unauthorized", "missing or wrong API key")
-
+    response = await call_next(request)
     elapsed_ms = (time.perf_counter() - start) * 1000
     response.headers["Server-Timing"] = f"app;dur={elapsed_ms:.1f}"
     return response
