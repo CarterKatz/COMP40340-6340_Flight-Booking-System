@@ -1,121 +1,110 @@
-# Flight Booking System
+# Flight Booking System — Project 3
 
-Airline reservation backend for COMP 4340/6340 Project 2, built to the
-Flight Control contract.
-
-- URL: `http://localhost:8080`
-- API key: `dev-key`
-
+FastAPI airline backend with two PostgreSQL catalog nodes and a synchronously
+replicated booking database. All reservation state remains in one transaction
+domain. The original Project 2 build is preserved for comparison.
 
 ## Start the airline
 
-Requires Docker Desktop. From the repository's top folder, enter the project
-directory first:
+Requires Docker Desktop. From the repository root:
 
-```
-cd COMP40340-6340_Flight-Booking-System
-docker compose up --build
+```powershell
+docker compose -f compose.replication.yaml up -d --build
 ```
 
-In a separate terminal, check that it is running:
+- API: **http://localhost:18081**
+- Bearer API key: **dev-key**
 
-```
-curl -H "Authorization: Bearer (DEV KEY HERE)" http://localhost:8080/health
+Startup generates and loads the unchanged 2027 Flight Control catalog, starts
+both catalog nodes, verifies the synchronous booking standby, then starts the
+API. These volumes are separate from the original Project 2 installation.
+
+```powershell
+curl.exe -H 'Authorization: Bearer dev-key' http://localhost:18081/health
 ```
 
-Bookings are kept in a Docker volume and survive restarts. To wipe all
-data as well, run 
-```
-docker compose down -v
+If startup fails, inspect:
+
+```powershell
+docker compose -f compose.replication.yaml logs sync-ready catalog-setup app
 ```
 
-## Optional UI experience
+To stop without removing booking data:
 
-To run the UI, in a separate Terminal:
-
+```powershell
+docker compose -f compose.replication.yaml down
 ```
-cd COMP40340-6340_Flight-Booking-System
+
+A promoted standby must not be reused as an uninitialized replica. The recovery
+runner uses independent trial projects and retains their volumes.
+
+## Run Flight Control
+
+Install [uv](https://docs.astral.sh/uv/), then:
+
+```powershell
+uv sync
+uv run flightcontrol test --url http://localhost:18081 --key dev-key --test 5 --seed 4340 --json
+```
+
+Use test 2, 3, 4 or 5 as required. Each graded test resets its target airline.
+Run tests sequentially and do not create bookings through the UI during them.
+
+## Repeat the Project 3 experiments
+
+Run these scripts sequentially from a Docker-enabled PowerShell 7 terminal:
+
+```powershell
+pwsh -NoProfile -File scripts/run-paired-tests.ps1
+pwsh -NoProfile -File scripts/run-catalog-comparison.ps1
+pwsh -NoProfile -File scripts/run-recovery-trials.ps1
+```
+
+| Experiment | What it repeats | Guide |
+| --- | --- | --- |
+| Project 2 vs. Project 3 | Tests 2–5, seed 4340, same unmodified Linux client | [A/B tests](docs/FLIGHTCONTROL_AB.md) |
+| One vs. two catalog nodes | Identical 2027/2028 searches, repeated timings and plans | [Catalog procedure](docs/CATALOG_COMPARISON.md) |
+| Primary failure | Three synchronous booking failovers with an external ledger | [Replication and recovery](docs/REPLICATION.md) |
+
+Scripts retain timestamped raw JSON and logs under `data/project3/`. Reviewed
+results are preserved separately under `experiments/results/`. See
+[measured catalog results](docs/CATALOG_RESULTS.md) and the
+[API sequence diagram](docs/API_SEQUENCE.md).
+
+The catalog scale lab uses port 18080, the pinned baseline 18082 and recovery
+trials 18581. The 2028 catalog is for scale comparisons only. Graded checks use
+2027. Experiments do not modify the original airline's volumes.
+
+Generate charts from completed JSON, using the paths printed by the scripts:
+
+```powershell
+uv run --no-sync --with matplotlib python -m experiments.render_results --catalog experiments/results/catalog-20261207-155026 --output docs/figures
+```
+
+Add `--p2 <paired-run>/p2 --p3 <paired-run>/p3` for A/B charts and
+`--recovery <recovery-run>` for recovery times. PNG and SVG outputs contain actual
+measurements; incompatible or incomplete evidence is rejected.
+
+## Optional UI
+
+```powershell
+$env:FLIGHT_API_URL = 'http://localhost:18081'
 uv run python -m app.gradio_ui
 ```
 
-You will be given a URL to run in your browser. This URL should be http://127.0.0.1:7860
+Open the printed URL, normally http://127.0.0.1:7860. Search, choose an itinerary,
+enter passenger names, hold/book, and cancel using the returned booking ID.
+[Search](docs/figures/ui-search.jpg), [booking](docs/figures/ui-booked.jpg) and
+[cancellation](docs/figures/ui-cancelled.jpg) screenshots show the verified UI.
 
-To check the status of your booking, run this in a separate terminal:
-```
-curl -H 'Authorization: Bearer (DEV KEY HERE)' \
-  http://localhost:8080/bookings/(BOOKING ID HERE)
-```
+## Verification and compatibility
 
-## For Enoch Levandovsky
+- [Search and catalog tests](tests/SEARCH.md)
+- [Catalog setup and migrations](docs/CATALOG_NODES.md)
+- [Project 2 additive migration](docs/CATALOG_CHECKPOINT.md)
+- [Preserved Project 2 README](docs/PROJECT2_README.md)
+- [Feature branch boundaries](docs/PROJECT3_BRANCHES.md)
 
-Running the tests should be the same as the parent program:
-
-```
-cd COMP40340-6340_Flight-Booking-System
-uv run flightcontrol test --url http://localhost:8080 --key dev-key --test N
-```
-
-Replace N with a value between 1-5 to run the coresponding tests
-
-| Test | What happens | Must hold (otherwise the test scores 0) | Score from 0 to 1 |
-|---|---|---|---|
-| 1 Steady | 1 traveler per second, always on while you are connected | nothing, it is for watching | not scored |
-| 2 Rush | travelers per second step up 5, 10, 20, 30, 40, 30 seconds each step | no oversell, no partial itinerary | highest step where 95% of travelers are correct and the p95 of each correct traveler's server time, added up over its calls, is under 500 ms. Divided by 40 |
-| 3 Last seat | 10 rounds. A flight is filled to within 1 to 3 seats, then 40 travelers try to book it at once | exactly the remaining seats sold, every loser gets `409` | rounds passed divided by 10 |
-| 4 Restart | 5 travelers per second for 3 minutes, restart called at 60 seconds | every confirmed booking still there, new `boot_id`, healthy within 60 seconds | fraction of travelers correct after you come back |
-| 5 Audit | 10 travelers per second for 3 minutes with duplicate requests, cancellations, declined payments and abandoned holds, then a 70 second drain | no answer breaks a rule, at least 95% of travelers correct, at least 100 bookings made, and stats, per-flight seats and the booking export all match Flight Control's record exactly | 1 if everything holds |
-
-## Application flow
-
-```mermaid
-flowchart TD
-    A([Start service]) --> B["Open database connection pool"]
-    B --> C["Receive HTTP request"]
-    C --> D{"API key valid?"}
-    D -- No --> E["Return 401 Unauthorized"]
-    D -- Yes --> F{"Which endpoint?"}
-
-    F -- "GET /health" --> H["Check database connection"]
-    H --> I["Return health status"]
-
-    F -- "GET /search" --> J["Validate airport codes"]
-    J --> K{"Airports valid?"}
-    K -- No --> L["Return 422 error"]
-    K -- Yes --> M["Find, filter, and rank available itineraries"]
-    M --> N["Return itinerary results"]
-
-    F -- "POST /holds" --> O["Validate itinerary and check seats"]
-    O --> P{"Enough seats?"}
-    P -- No --> Q["Return 409 Sold Out"]
-    P -- Yes --> R["Create 60-second seat hold"]
-    R --> S["Return hold details"]
-
-    F -- "POST /bookings" --> T{"Idempotency key already used?"}
-    T -- Yes --> U{"Same request?"}
-    U -- No --> V["Return 422 key-reuse error"]
-    U -- Yes --> W["Return saved response"]
-    T -- No --> X{"Hold active and passenger count valid?"}
-    X -- No --> Y["Return hold or validation error"]
-    X -- Yes --> Z{"Payment accepted?"}
-    Z -- No --> AA["Release hold and return payment error"]
-    Z -- Yes --> AB["Mark hold booked, update seats, and save booking"]
-    AB --> AC["Save idempotent response and return booking"]
-
-    F -- "GET booking" --> AD{"Booking exists?"}
-    AD -- No --> AE["Return 404"]
-    AD -- Yes --> AF["Return booking details"]
-
-    F -- "DELETE booking" --> AG{"Booking exists?"}
-    AG -- No --> AH["Return 404"]
-    AG -- Yes --> AI["Cancel confirmed booking and release seats"]
-    AI --> AJ["Return booking status"]
-
-    F -- "Admin endpoint" --> AK["Return stats, flight inventory, booking export, or admin action"]
-```
-
-## Stop the airline
-
-```
-cd COMP40340-6340_Flight-Booking-System
-docker compose down
-```
+The original `docker compose up -d --build` layout remains available on port
+8080. Existing volumes need the additive migration documented above before using
+new application code. Do not delete a volume to apply that migration.
