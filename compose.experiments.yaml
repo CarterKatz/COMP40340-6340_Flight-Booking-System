@@ -1,0 +1,14 @@
+name: flight-experiment-client
+services:
+  runner:
+    build:
+      context: .
+      dockerfile: Dockerfile.experiments
+    volumes:
+      - ./:/work:ro
+      - ./data/project3:/work/data/project3
+    networks: [airline]
+networks:
+  airline:
+    external: true
+    name: ${EXPERIMENT_NETWORK:-flight-replication-lab_default}

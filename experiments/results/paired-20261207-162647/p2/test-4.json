@@ -1,0 +1,66 @@
+{
+  "score": 1.0,
+  "gates_ok": true,
+  "gates": [],
+  "timeline": {
+    "boot_before": "ea6db40fb35b4b218defe5f5624bf30e",
+    "restart_status": 202,
+    "restart_at": 60.0,
+    "down_at": 61.1,
+    "up_at": 62.1,
+    "boot_after": "f5d2e24c94944db5bc17f7dc0893c2c9",
+    "down_s": 1.0
+  },
+  "lost": [],
+  "after_recovery": {
+    "travelers": 580,
+    "correct": 1.0
+  },
+  "summary": "back in 2 s, 100% correct after",
+  "travelers": 917,
+  "travelers_ok": 910,
+  "failed_because": {
+    "search answered connect: ConnectError": 5,
+    "search answered timeout": 2
+  },
+  "not_started": 0,
+  "ops": {
+    "book": {
+      "n": 328,
+      "codes": {
+        "402": 34,
+        "201": 294
+      },
+      "p95_rtt_ms": 27.4,
+      "p95_server_ms": 11.0
+    },
+    "cancel": {
+      "n": 15,
+      "codes": {
+        "200": 15
+      },
+      "p95_rtt_ms": 80.7,
+      "p95_server_ms": 13.4
+    },
+    "hold": {
+      "n": 387,
+      "codes": {
+        "201": 387
+      },
+      "p95_rtt_ms": 28.3,
+      "p95_server_ms": 13.4
+    },
+    "search": {
+      "n": 917,
+      "codes": {
+        "200": 910,
+        "connect": 5,
+        "timeout": 2
+      },
+      "p95_rtt_ms": 27.0,
+      "p95_server_ms": 5.5
+    }
+  },
+  "violations": {},
+  "duration_s": 187.3
+}

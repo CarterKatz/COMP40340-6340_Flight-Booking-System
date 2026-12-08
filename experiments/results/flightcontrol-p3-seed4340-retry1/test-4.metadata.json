@@ -1,0 +1,107 @@
+{
+  "test": 4,
+  "seed": 4340,
+  "exit_code": 0,
+  "elapsed_seconds": 210.32800000000861,
+  "metadata": {
+    "label": "p3",
+    "application": {
+      "commit": "b9341b9655070db22a31e7c946caabd026d900a9",
+      "dirty": true,
+      "source_sha256": "fa422f09353cd2a7a420c2e2ba77113c9dd2cafaf7a60a3a4e6cf7608e7b34af"
+    },
+    "postgres_version": "PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "catalog": {
+      "rows": 175224,
+      "files": [
+        {
+          "name": "flights-2027.csv",
+          "rows": 175224,
+          "year": 2027,
+          "sha256": "7b2f6f20a73458eb225822d843319bdbd16fb2dd2440af4058df4074e0f4aea8"
+        }
+      ],
+      "years": [
+        2027
+      ],
+      "layout": "split",
+      "origins": [
+        [
+          "BOI",
+          "BOS",
+          "LAS",
+          "MSP",
+          "PDX",
+          "PHX",
+          "SFO",
+          "SLC"
+        ],
+        [
+          "ATL",
+          "DEN",
+          "DFW",
+          "JFK",
+          "LAX",
+          "ORD",
+          "SEA"
+        ]
+      ],
+      "node_rows": [
+        54236,
+        120988
+      ],
+      "fingerprint": "bb15923e812cace12cb5847f117943b0ee2a4ac4fdefe80aa0f405383a9ea0b2"
+    },
+    "grader_sha256": "c2f9b5d86ad8d68d4a5d38bd77c85fc0ade784d3da6f9ac0b1ba1a072b18b45e"
+  },
+  "synchronous_state_before": {
+    "primary": {
+      "recovery": false,
+      "cluster": "project3_booking_primary",
+      "synchronous_commit": "remote_apply",
+      "synchronous_standby_names": "FIRST 1 (booking_standby)",
+      "fsync": "on",
+      "full_page_writes": "on",
+      "system_identifier": "7716701038991773735"
+    },
+    "standby": {
+      "recovery": true,
+      "cluster": "project3_booking_standby",
+      "system_identifier": "7716701038991773735"
+    },
+    "replicas": [
+      {
+        "application_name": "booking_standby",
+        "state": "streaming",
+        "sync_state": "sync",
+        "flush_lsn": "0/59C66B0",
+        "replay_lsn": "0/59C66B0"
+      }
+    ]
+  },
+  "synchronous_state_after": {
+    "primary": {
+      "recovery": false,
+      "cluster": "project3_booking_primary",
+      "synchronous_commit": "remote_apply",
+      "synchronous_standby_names": "FIRST 1 (booking_standby)",
+      "fsync": "on",
+      "full_page_writes": "on",
+      "system_identifier": "7716701038991773735"
+    },
+    "standby": {
+      "recovery": true,
+      "cluster": "project3_booking_standby",
+      "system_identifier": "7716701038991773735"
+    },
+    "replicas": [
+      {
+        "application_name": "booking_standby",
+        "state": "streaming",
+        "sync_state": "sync",
+        "flush_lsn": "0/5A95DC8",
+        "replay_lsn": "0/5A95DC8"
+      }
+    ]
+  }
+}
