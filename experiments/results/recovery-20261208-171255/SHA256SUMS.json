@@ -1,0 +1,17 @@
+{
+  "replication-containers.json": "817665719b206ed5d4a7dcf2e94da48bbd8461f1bd684573e9177ffdb025d627",
+  "replication-packages.txt": "86f61ba97f8557b4bdd81882fdf1a426259742a9bb80c23b739c1880d6578106",
+  "replication-resources.json": "d2bff784d03291ec158151cdeb7d01a9873e7c0ec70024c3f734cde1216619a8",
+  "trial-1/acknowledgements.jsonl": "e248786e2538986cda9215f4a3816723fefa29088e380d7293f2ebc8893834b3",
+  "trial-1/recovery.json": "597255337735a60731f8df6a476034f3ed73b7e3d518796b223732c3ee65d055",
+  "trial-1-containers.log": "486976e5a1c9e464e3816f76857242ce9880de9788fbf77a3353b64ea4747e0d",
+  "trial-1-volumes.txt": "d075e5fb202025d3d557ad4f370c797c6ea0ba6cb9c22698a59edd71cf3b4578",
+  "trial-2/acknowledgements.jsonl": "fdfe89ef7dfc66d696c440e3c6b9fd2230df42898aa725268fecea7a3de442b6",
+  "trial-2/recovery.json": "7244c146a548dc0792870a07d7dfd9fbdb7aad8a417675b3fb1dcda3c7ec4aba",
+  "trial-2-containers.log": "d7f642e9c3b44e4c8adda1197febec19b8e63b182cc4349f8d4e5d822fad9831",
+  "trial-2-volumes.txt": "a0eee7adfb8b77579fef536f7a68fa04e58fbf0820566274002ee7d51fd5b70d",
+  "trial-3/acknowledgements.jsonl": "e03b855f7a96f8caadf8b99cd58401bd462ea0319deb8077e8536cc27f682cf3",
+  "trial-3/recovery.json": "f6e35398768acf16b04baa3667ca4354521cf49e7c7af51f205b9b67b2fd8b2b",
+  "trial-3-containers.log": "380305bc3d2aab66eb1ce874999332a89eb82dbe14c7b9b2a4f1073cd3d10097",
+  "trial-3-volumes.txt": "fc63a45efd45fabfc5fa9dfa39b57e319a352d9408d6e358d60ee9c4f6969e7c"
+}

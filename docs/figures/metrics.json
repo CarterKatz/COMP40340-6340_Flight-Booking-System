@@ -41,5 +41,25 @@
       1.0,
       1.0
     ]
-  }
+  },
+  "recovery": [
+    {
+      "project": "flight-recovery-20261208171259-ec67baca-1",
+      "recovery_seconds": 4.921999999991385,
+      "acknowledged": 160,
+      "lost": 0
+    },
+    {
+      "project": "flight-recovery-20261208171503-2baafa38-2",
+      "recovery_seconds": 4.967999999993481,
+      "acknowledged": 160,
+      "lost": 0
+    },
+    {
+      "project": "flight-recovery-20261208171701-4c40cbf7-3",
+      "recovery_seconds": 6.172000000005937,
+      "acknowledged": 156,
+      "lost": 0
+    }
+  ]
 }

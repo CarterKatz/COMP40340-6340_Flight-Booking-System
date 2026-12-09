@@ -1,0 +1,917 @@
+app-1  | 2026-12-09T00:16:12.696685516Z INFO:     Started server process [1]
+app-1  | 2026-12-09T00:16:12.696770484Z INFO:     Waiting for application startup.
+app-1  | 2026-12-09T00:16:12.729687096Z INFO:     Application startup complete.
+app-1  | 2026-12-09T00:16:12.730751566Z INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+app-1  | 2026-12-09T00:16:12.894172870Z INFO:     172.20.0.1:44344 - "GET /health HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:17.172275596Z INFO:     172.20.0.1:44348 - "GET /search?origin=SEA&destination=ATL&date=2027-03-06&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:17.179216146Z INFO:     172.20.0.1:44380 - "GET /search?origin=SEA&destination=ATL&date=2027-03-10&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:17.279518869Z INFO:     172.20.0.1:44372 - "GET /search?origin=LAX&destination=SFO&date=2027-03-01&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:17.280654759Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.281458593Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.370644409Z INFO:     172.20.0.1:44360 - "GET /search?origin=DEN&destination=ORD&date=2027-03-25&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:17.373365172Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.376686135Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.379783543Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.403577209Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.407720866Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.433175573Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.606860206Z INFO:     172.20.0.1:44380 - "GET /search?origin=BOI&destination=JFK&date=2027-03-25&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:17.665536743Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.668703520Z INFO:     172.20.0.1:44372 - "GET /search?origin=SEA&destination=ATL&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:17.691537601Z INFO:     172.20.0.1:44360 - "GET /search?origin=SEA&destination=ATL&date=2027-03-24&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:17.709413645Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.720959308Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.730130022Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.739401270Z INFO:     172.20.0.1:44348 - "GET /search?origin=LAX&destination=SFO&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:17.758491550Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.776684719Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.777565869Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:17.821411238Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:18.523277396Z INFO:     172.20.0.1:44380 - "GET /search?origin=LAX&destination=SFO&date=2027-03-01&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:18.581947219Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:18.593355167Z INFO:     172.20.0.1:44372 - "GET /search?origin=DEN&destination=ORD&date=2027-03-24&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:18.598655749Z INFO:     172.20.0.1:44360 - "GET /search?origin=DEN&destination=ORD&date=2027-03-05&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:18.604013682Z INFO:     172.20.0.1:44348 - "GET /search?origin=DEN&destination=ORD&date=2027-03-25&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:18.638585605Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:18.641424026Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:18.648162281Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:18.648825295Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:18.680748615Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:18.682394526Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:18.684393968Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:19.275277484Z INFO:     172.20.0.1:44348 - "GET /search?origin=SEA&destination=ATL&date=2027-03-05&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:19.293020399Z INFO:     172.20.0.1:44360 - "GET /search?origin=SEA&destination=ATL&date=2027-03-08&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:19.311689563Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:19.329933903Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:19.370508763Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:19.376197467Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:19.395991280Z INFO:     172.20.0.1:44380 - "GET /search?origin=DEN&destination=ORD&date=2027-03-16&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:19.396733879Z INFO:     172.20.0.1:44372 - "GET /search?origin=DEN&destination=ORD&date=2027-03-01&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:19.472000908Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:19.472421721Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:19.509022002Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:19.517594227Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.010593767Z INFO:     172.20.0.1:44372 - "GET /search?origin=BOI&destination=JFK&date=2027-03-18&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:20.043064116Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.079265507Z INFO:     172.20.0.1:44380 - "GET /search?origin=SEA&destination=ATL&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:20.083083910Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.095047496Z INFO:     172.20.0.1:44348 - "GET /search?origin=SEA&destination=ATL&date=2027-03-28&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:20.112118655Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.115550574Z INFO:     172.20.0.1:44360 - "GET /search?origin=SEA&destination=ATL&date=2027-03-17&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:20.127844037Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.149959164Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.154970752Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.171868177Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.192932313Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.809743531Z INFO:     172.20.0.1:44372 - "GET /search?origin=BOI&destination=JFK&date=2027-03-16&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:20.865483850Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.899895626Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.907079651Z INFO:     172.20.0.1:44360 - "GET /search?origin=SEA&destination=ATL&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:20.934577671Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:20.976526735Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:21.006223137Z INFO:     172.20.0.1:44380 - "GET /search?origin=DEN&destination=ORD&date=2027-03-11&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:21.012950328Z INFO:     172.20.0.1:44348 - "GET /search?origin=DEN&destination=ORD&date=2027-03-01&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:21.036365136Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:21.038271789Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:21.068251774Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:21.069400087Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:21.780629581Z INFO:     172.20.0.1:44372 - "GET /search?origin=SEA&destination=ATL&date=2027-03-21&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:21.872532045Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:21.879976317Z INFO:     172.20.0.1:44380 - "GET /search?origin=DEN&destination=ORD&date=2027-03-13&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:21.954695012Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:21.964357787Z INFO:     172.20.0.1:44360 - "GET /search?origin=LAX&destination=SFO&date=2027-03-19&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:21.969996130Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:21.998700271Z INFO:     172.20.0.1:44348 - "GET /search?origin=DEN&destination=ORD&date=2027-03-04&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:22.005232181Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.007940928Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.022760208Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.030725270Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.041785948Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.484894761Z INFO:     172.20.0.1:44372 - "GET /search?origin=SEA&destination=ATL&date=2027-03-08&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:22.489198490Z INFO:     172.20.0.1:44380 - "GET /search?origin=SEA&destination=ATL&date=2027-03-09&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:22.526690469Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.527091573Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.531457083Z INFO:     172.20.0.1:44360 - "GET /search?origin=LAX&destination=SFO&date=2027-03-18&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:22.535113328Z INFO:     172.20.0.1:44348 - "GET /search?origin=LAX&destination=SFO&date=2027-03-16&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:22.579831927Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.579968616Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.580391459Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.583282637Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.611761600Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:22.623838667Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:23.234673460Z INFO:     172.20.0.1:44380 - "GET /search?origin=BOI&destination=JFK&date=2027-03-22&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:23.264335365Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:23.290158184Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:23.295955551Z INFO:     172.20.0.1:44372 - "GET /search?origin=SEA&destination=ATL&date=2027-03-19&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:23.322727555Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:23.338514599Z INFO:     172.20.0.1:44360 - "GET /search?origin=LAX&destination=SFO&date=2027-03-09&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:23.347364835Z INFO:     172.20.0.1:44348 - "GET /search?origin=LAX&destination=SFO&date=2027-03-02&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:23.362529120Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:23.371411398Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:23.375035376Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:23.398237119Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:23.406576956Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.069193632Z INFO:     172.20.0.1:44348 - "GET /search?origin=BOI&destination=JFK&date=2027-03-12&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:24.084721347Z INFO:     172.20.0.1:44380 - "GET /search?origin=BOI&destination=JFK&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:24.102300747Z INFO:     172.20.0.1:44372 - "GET /search?origin=BOI&destination=JFK&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:24.155137208Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.199700496Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.269397788Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.272973957Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.293124828Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.308315293Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.382190052Z INFO:     172.20.0.1:44360 - "GET /search?origin=LAX&destination=SFO&date=2027-03-10&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:24.412875114Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.466289728Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.909962614Z INFO:     172.20.0.1:44380 - "GET /search?origin=SEA&destination=ATL&date=2027-03-11&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:24.917369865Z INFO:     172.20.0.1:44372 - "GET /search?origin=SEA&destination=ATL&date=2027-03-23&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:24.964722173Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.968772772Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:24.971550207Z INFO:     172.20.0.1:44348 - "GET /search?origin=DEN&destination=ORD&date=2027-03-13&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:24.989557281Z INFO:     172.20.0.1:44360 - "GET /search?origin=LAX&destination=SFO&date=2027-03-05&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:24.997891634Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.012676073Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.017700485Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.026099367Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.053819449Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.060254882Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.654065361Z INFO:     172.20.0.1:44372 - "GET /search?origin=BOI&destination=JFK&date=2027-03-23&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:25.656970854Z INFO:     172.20.0.1:44360 - "GET /search?origin=BOI&destination=JFK&date=2027-03-03&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:25.691960729Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.714582209Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.740869078Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.754491605Z INFO:     172.20.0.1:44348 - "GET /search?origin=LAX&destination=SFO&date=2027-03-03&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:25.757376544Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.769481354Z INFO:     172.20.0.1:44380 - "GET /search?origin=LAX&destination=SFO&date=2027-03-19&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:25.787764774Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.798153244Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.815215592Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:25.829980293Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:26.466828821Z INFO:     172.20.0.1:44360 - "GET /search?origin=BOI&destination=JFK&date=2027-03-16&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:26.554805411Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:26.583036177Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:26.670566528Z INFO:     172.20.0.1:44380 - "GET /search?origin=DEN&destination=ORD&date=2027-03-27&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:26.675755129Z INFO:     172.20.0.1:44372 - "GET /search?origin=LAX&destination=SFO&date=2027-03-02&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:26.680750468Z INFO:     172.20.0.1:44348 - "GET /search?origin=LAX&destination=SFO&date=2027-03-18&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:26.742470624Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:26.745326682Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:26.746107560Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:26.793513778Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:26.801020609Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:26.801331488Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:27.281340016Z INFO:     172.20.0.1:44348 - "GET /search?origin=BOI&destination=JFK&date=2027-03-03&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:27.281766559Z INFO:     172.20.0.1:44372 - "GET /search?origin=BOI&destination=JFK&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:27.325875928Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:27.326685649Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:27.333616133Z INFO:     172.20.0.1:44360 - "GET /search?origin=SEA&destination=ATL&date=2027-03-21&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:27.359243732Z INFO:     172.20.0.1:44380 - "GET /search?origin=SEA&destination=ATL&date=2027-03-24&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:27.382420471Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:27.383217353Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:27.385912436Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:27.392969454Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:27.418282425Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:27.420720303Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.172538115Z INFO:     172.20.0.1:44372 - "GET /search?origin=SEA&destination=ATL&date=2027-03-18&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:28.178967937Z INFO:     172.20.0.1:44348 - "GET /search?origin=SEA&destination=ATL&date=2027-03-05&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:28.184782072Z INFO:     172.20.0.1:44380 - "GET /search?origin=LAX&destination=SFO&date=2027-03-27&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:28.185635507Z INFO:     172.20.0.1:44360 - "GET /search?origin=LAX&destination=SFO&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:28.221473110Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.224880872Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.225886892Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.229473678Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.270419983Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.276291690Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.278261810Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.280063545Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.874066251Z INFO:     172.20.0.1:44360 - "GET /search?origin=BOI&destination=JFK&date=2027-03-13&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:28.909608488Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.938167779Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:28.973510753Z INFO:     172.20.0.1:44380 - "GET /search?origin=SEA&destination=ATL&date=2027-03-19&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:28.998344434Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:29.021567021Z INFO:     172.20.0.1:44348 - "GET /search?origin=LAX&destination=SFO&date=2027-03-24&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:29.027101339Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:29.040212958Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:29.052193412Z INFO:     172.20.0.1:44372 - "GET /search?origin=DEN&destination=ORD&date=2027-03-11&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:29.070721700Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:29.071527210Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:29.090407845Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:29.860280348Z INFO:     172.20.0.1:44372 - "GET /search?origin=SEA&destination=ATL&date=2027-03-19&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:29.913792425Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:29.946244511Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.021742325Z INFO:     172.20.0.1:44380 - "GET /search?origin=LAX&destination=SFO&date=2027-03-12&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:30.051649366Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.061815733Z INFO:     172.20.0.1:44360 - "GET /search?origin=DEN&destination=ORD&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:30.086105166Z INFO:     172.20.0.1:44348 - "GET /search?origin=DEN&destination=ORD&date=2027-03-25&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:30.090833015Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.094557199Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.115774599Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.119027815Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.140839112Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.519224002Z INFO:     172.20.0.1:44360 - "GET /search?origin=SEA&destination=ATL&date=2027-03-25&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:30.557781170Z INFO:     172.20.0.1:44380 - "GET /search?origin=SEA&destination=ATL&date=2027-03-26&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:30.567134090Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.589374231Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.613256631Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.617319517Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.675319559Z INFO:     172.20.0.1:44372 - "GET /search?origin=DEN&destination=ORD&date=2027-03-02&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:30.679476890Z INFO:     172.20.0.1:44348 - "GET /search?origin=DEN&destination=ORD&date=2027-03-08&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:30.708582362Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.709189654Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.729942624Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:30.742988413Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:31.323359707Z INFO:     172.20.0.1:44348 - "GET /search?origin=BOI&destination=JFK&date=2027-03-11&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:31.350303012Z INFO:     172.20.0.1:44348 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:31.359415975Z INFO:     172.20.0.1:44360 - "GET /search?origin=SEA&destination=ATL&date=2027-03-16&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:31.391303718Z INFO:     172.20.0.1:44348 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:31.393300731Z INFO:     172.20.0.1:44360 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:31.424668496Z INFO:     172.20.0.1:44360 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:31.450541722Z INFO:     172.20.0.1:44380 - "GET /search?origin=LAX&destination=SFO&date=2027-03-07&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:31.475800847Z INFO:     172.20.0.1:44372 - "GET /search?origin=DEN&destination=ORD&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:31.477943334Z INFO:     172.20.0.1:44380 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:31.501416099Z INFO:     172.20.0.1:44372 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:31.503799222Z INFO:     172.20.0.1:44380 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:31.525032504Z INFO:     172.20.0.1:44372 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:36.365693938Z INFO:     172.20.0.1:46132 - "GET /search?origin=LAX&destination=SFO&date=2027-03-23&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:36.379735687Z INFO:     172.20.0.1:46138 - "GET /search?origin=LAX&destination=SFO&date=2027-03-23&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:36.432168357Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:36.436509976Z INFO:     172.20.0.1:46150 - "GET /search?origin=BOI&destination=JFK&date=2027-03-22&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:36.453385205Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:36.456450464Z INFO:     172.20.0.1:46144 - "GET /search?origin=SEA&destination=ATL&date=2027-03-20&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:36.473554201Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:36.478291084Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:36.494876055Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:36.505336446Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:36.524246180Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:36.533360798Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:36.941687845Z INFO:     172.20.0.1:46132 - "GET /search?origin=BOI&destination=JFK&date=2027-03-06&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:37.023802892Z INFO:     172.20.0.1:46138 - "GET /search?origin=LAX&destination=SFO&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:37.026407340Z INFO:     172.20.0.1:46144 - "GET /search?origin=SEA&destination=ATL&date=2027-03-19&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:37.055404733Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.057981114Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.075720019Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.087115101Z INFO:     172.20.0.1:46150 - "GET /search?origin=DEN&destination=ORD&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:37.090773688Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.103726477Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.110979547Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.113008897Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.128737599Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.733294458Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-18&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:37.755134887Z INFO:     172.20.0.1:46132 - "GET /search?origin=BOI&destination=JFK&date=2027-03-23&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:37.774461591Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.780907420Z INFO:     172.20.0.1:46150 - "GET /search?origin=SEA&destination=ATL&date=2027-03-20&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:37.799656365Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.812917763Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.817960554Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.833534065Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.844380253Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.883881251Z INFO:     172.20.0.1:46144 - "GET /search?origin=DEN&destination=ORD&date=2027-03-16&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:37.897717719Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:37.919037510Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:38.538661880Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:38.602628802Z INFO:     172.20.0.1:46144 - "GET /search?origin=SEA&destination=ATL&date=2027-03-10&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:38.622068709Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:38.641951391Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:38.669394186Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:38.674474489Z INFO:     172.20.0.1:46132 - "GET /search?origin=LAX&destination=SFO&date=2027-03-04&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:38.698523506Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:38.706573630Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:38.728417888Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:38.747655282Z INFO:     172.20.0.1:46150 - "GET /search?origin=DEN&destination=ORD&date=2027-03-08&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:38.768651247Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:38.792123823Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:39.351090018Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-19&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:39.368179567Z INFO:     172.20.0.1:46144 - "GET /search?origin=BOI&destination=JFK&date=2027-03-07&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:39.390295452Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:39.408716623Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:39.424434518Z INFO:     172.20.0.1:46150 - "GET /search?origin=SEA&destination=ATL&date=2027-03-07&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:39.437065568Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:39.451812405Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:39.459307618Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:39.464118794Z INFO:     172.20.0.1:46132 - "GET /search?origin=LAX&destination=SFO&date=2027-03-27&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:39.485156144Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:39.488910817Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:39.509986270Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:40.230528663Z INFO:     172.20.0.1:46138 - "GET /search?origin=SEA&destination=ATL&date=2027-03-28&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:40.243857017Z INFO:     172.20.0.1:46150 - "GET /search?origin=SEA&destination=ATL&date=2027-03-24&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:40.266964884Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:40.323312226Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:40.341870864Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:40.370183462Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:40.375813356Z INFO:     172.20.0.1:46144 - "GET /search?origin=DEN&destination=ORD&date=2027-03-03&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:40.402177066Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:40.419931195Z INFO:     172.20.0.1:46132 - "GET /search?origin=DEN&destination=ORD&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:40.441817068Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:40.447963930Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:40.469923115Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.113629765Z INFO:     172.20.0.1:46132 - "GET /search?origin=BOI&destination=JFK&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:41.117640059Z INFO:     172.20.0.1:46138 - "GET /search?origin=SEA&destination=ATL&date=2027-03-27&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:41.148808638Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.152538869Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.219895981Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.228583507Z INFO:     172.20.0.1:46144 - "GET /search?origin=SEA&destination=ATL&date=2027-03-11&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:41.230302621Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.248849978Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.261856583Z INFO:     172.20.0.1:46150 - "GET /search?origin=LAX&destination=SFO&date=2027-03-19&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:41.275770598Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.283531170Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.306148746Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.787771121Z INFO:     172.20.0.1:46132 - "GET /search?origin=BOI&destination=JFK&date=2027-03-25&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:41.818704192Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.846810142Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.878179528Z INFO:     172.20.0.1:46138 - "GET /search?origin=LAX&destination=SFO&date=2027-03-26&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:41.898261357Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.918846757Z INFO:     172.20.0.1:46150 - "GET /search?origin=DEN&destination=ORD&date=2027-03-17&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:41.921671230Z INFO:     172.20.0.1:46144 - "GET /search?origin=LAX&destination=SFO&date=2027-03-26&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:41.929533490Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.941426321Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.951242242Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.967514464Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:41.978106931Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:42.611274794Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-11&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:42.645195753Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:42.656744995Z INFO:     172.20.0.1:46144 - "GET /search?origin=BOI&destination=JFK&date=2027-03-26&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:42.682059013Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:42.697533508Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:42.721185158Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:42.735484111Z INFO:     172.20.0.1:46132 - "GET /search?origin=LAX&destination=SFO&date=2027-03-27&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:42.747829921Z INFO:     172.20.0.1:46150 - "GET /search?origin=LAX&destination=SFO&date=2027-03-03&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:42.756395899Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:42.773772782Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:42.779679700Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:42.797557501Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:43.427045103Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-27&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:43.448918124Z INFO:     172.20.0.1:46150 - "GET /search?origin=SEA&destination=ATL&date=2027-03-20&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:43.459445019Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:43.483744365Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:43.515561961Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:43.535956920Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:43.731218877Z INFO:     172.20.0.1:46132 - "GET /search?origin=DEN&destination=ORD&date=2027-03-07&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:43.747332346Z INFO:     172.20.0.1:46144 - "GET /search?origin=DEN&destination=ORD&date=2027-03-02&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:43.767642101Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:43.780883321Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:43.798187653Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:43.813008479Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:44.329366948Z INFO:     172.20.0.1:46144 - "GET /search?origin=BOI&destination=JFK&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:44.373921927Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:44.404808757Z INFO:     172.20.0.1:46150 - "GET /search?origin=SEA&destination=ATL&date=2027-03-12&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:44.435075900Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:44.440554115Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:44.483408186Z INFO:     172.20.0.1:46138 - "GET /search?origin=DEN&destination=ORD&date=2027-03-06&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:44.486095501Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:44.492266841Z INFO:     172.20.0.1:46132 - "GET /search?origin=DEN&destination=ORD&date=2027-03-27&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:44.516732679Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:44.521595095Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:44.555294281Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:44.562394591Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:44.987961480Z INFO:     172.20.0.1:46150 - "GET /search?origin=BOI&destination=JFK&date=2027-03-09&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:45.012353076Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:45.054217512Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:45.060748650Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-15&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:45.086162313Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:45.121180329Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:45.268187942Z INFO:     172.20.0.1:46132 - "GET /search?origin=LAX&destination=SFO&date=2027-03-11&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:45.315564286Z INFO:     172.20.0.1:46144 - "GET /search?origin=LAX&destination=SFO&date=2027-03-04&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:45.317295914Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:45.346806703Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:45.357210575Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:45.422340946Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.010199938Z INFO:     172.20.0.1:46138 - "GET /search?origin=SEA&destination=ATL&date=2027-03-09&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:46.020601619Z INFO:     172.20.0.1:46144 - "GET /search?origin=SEA&destination=ATL&date=2027-03-11&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:46.058808127Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.063889114Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.101764125Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.118715009Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.123910238Z INFO:     172.20.0.1:46150 - "GET /search?origin=DEN&destination=ORD&date=2027-03-03&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:46.147763955Z INFO:     172.20.0.1:46132 - "GET /search?origin=DEN&destination=ORD&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:46.151207881Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.174485591Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.189267382Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.202090324Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.619870594Z INFO:     172.20.0.1:46150 - "GET /search?origin=BOI&destination=JFK&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:46.649837481Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.676107537Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.751136781Z INFO:     172.20.0.1:46144 - "GET /search?origin=SEA&destination=ATL&date=2027-03-01&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:46.769539334Z INFO:     172.20.0.1:46138 - "GET /search?origin=SEA&destination=ATL&date=2027-03-01&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:46.789960930Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.802404093Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.823791383Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.837459764Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.874957194Z INFO:     172.20.0.1:46132 - "GET /search?origin=DEN&destination=ORD&date=2027-03-11&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:46.924317588Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:46.954472652Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:47.469903574Z INFO:     172.20.0.1:46150 - "GET /search?origin=SEA&destination=ATL&date=2027-03-09&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:47.492470174Z INFO:     172.20.0.1:46144 - "GET /search?origin=BOI&destination=JFK&date=2027-03-02&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:47.498350978Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:47.529711740Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:47.535018868Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:47.571403682Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:47.596866815Z INFO:     172.20.0.1:46132 - "GET /search?origin=DEN&destination=ORD&date=2027-03-13&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:47.626899164Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:47.645608616Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:47.660514562Z INFO:     172.20.0.1:46138 - "GET /search?origin=DEN&destination=ORD&date=2027-03-03&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:47.681079833Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:47.697976897Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:48.275574696Z INFO:     172.20.0.1:46150 - "GET /search?origin=SEA&destination=ATL&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:48.297823328Z INFO:     172.20.0.1:46132 - "GET /search?origin=BOI&destination=JFK&date=2027-03-28&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:48.319569362Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:48.325661764Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:48.360771419Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:48.368074640Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:48.448949713Z INFO:     172.20.0.1:46144 - "GET /search?origin=LAX&destination=SFO&date=2027-03-12&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:48.472993965Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:48.482987515Z INFO:     172.20.0.1:46138 - "GET /search?origin=DEN&destination=ORD&date=2027-03-26&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:48.505183331Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:48.507094147Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:48.525263800Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:49.029465884Z INFO:     172.20.0.1:46150 - "GET /search?origin=BOI&destination=JFK&date=2027-03-12&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:49.046001677Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:49.082525726Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:49.117241344Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:49.152160989Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:49.191299660Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:49.225929974Z INFO:     172.20.0.1:46132 - "GET /search?origin=SEA&destination=ATL&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:49.248082518Z INFO:     172.20.0.1:46144 - "GET /search?origin=LAX&destination=SFO&date=2027-03-13&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:49.250124325Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:49.278591722Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:49.284551997Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:49.306354330Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1  | 2026-12-09T00:16:50.027847380Z INFO:     172.20.0.1:46150 - "GET /search?origin=SEA&destination=ATL&date=2027-03-23&passengers=1 HTTP/1.1" 200 OK
+app-1  | 2026-12-09T00:16:50.030110206Z INFO:     172.20.0.1:46132 - "GET /search?origin=BOI&destination=JFK&date=2027-03-28&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:50.068666693Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:50.070634065Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:50.131185213Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:50.137255929Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:50.153593558Z INFO:     172.20.0.1:46144 - "GET /search?origin=SEA&destination=ATL&date=2027-03-07&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:50.226580530Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:50.270321728Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:50.375409430Z INFO:     172.20.0.1:46138 - "GET /search?origin=DEN&destination=ORD&date=2027-03-25&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:50.400008652Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:50.419864340Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:50.743881096Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-10&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:50.828980403Z INFO:     172.20.0.1:46132 - "GET /search?origin=SEA&destination=ATL&date=2027-03-05&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:50.883055377Z INFO:     172.20.0.1:46150 - "GET /search?origin=DEN&destination=ORD&date=2027-03-17&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:50.910781416Z INFO:     172.20.0.1:46144 - "GET /search?origin=DEN&destination=ORD&date=2027-03-17&passengers=1 HTTP/1.1" 200 OK
+primary-1  | 2026-12-09T00:15:20.903822881Z The files belonging to this database system will be owned by user "postgres".
+app-1      | 2026-12-09T00:16:50.954412552Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.016315366Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.017104747Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.084295809Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.188138502Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.287717351Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.375835420Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.395531148Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.528211375Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-01&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:51.543084568Z INFO:     172.20.0.1:46144 - "GET /search?origin=BOI&destination=JFK&date=2027-03-02&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:51.570072723Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.576871302Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.617161715Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.625177232Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.641645279Z INFO:     172.20.0.1:46150 - "GET /search?origin=DEN&destination=ORD&date=2027-03-17&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:51.660111447Z INFO:     172.20.0.1:46132 - "GET /search?origin=LAX&destination=SFO&date=2027-03-28&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:51.662135419Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.681188567Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+primary-1  | 2026-12-09T00:15:20.903879187Z This user must also own the server process.
+primary-1  | 2026-12-09T00:15:20.903887691Z 
+primary-1  | 2026-12-09T00:15:20.903890605Z The database cluster will be initialized with locale "en_US.utf8".
+primary-1  | 2026-12-09T00:15:20.903893425Z The default database encoding has accordingly been set to "UTF8".
+primary-1  | 2026-12-09T00:15:20.903895709Z The default text search configuration will be set to "english".
+primary-1  | 2026-12-09T00:15:20.903898354Z 
+primary-1  | 2026-12-09T00:15:20.903899768Z Data page checksums are disabled.
+primary-1  | 2026-12-09T00:15:20.903901376Z 
+primary-1  | 2026-12-09T00:15:20.903902852Z fixing permissions on existing directory /var/lib/postgresql/data ... ok
+primary-1  | 2026-12-09T00:15:20.914545640Z creating subdirectories ... ok
+primary-1  | 2026-12-09T00:15:20.914888428Z selecting dynamic shared memory implementation ... posix
+primary-1  | 2026-12-09T00:15:20.946267027Z selecting default "max_connections" ... 100
+primary-1  | 2026-12-09T00:15:20.991718002Z selecting default "shared_buffers" ... 128MB
+primary-1  | 2026-12-09T00:15:21.021472409Z selecting default time zone ... Etc/UTC
+primary-1  | 2026-12-09T00:15:21.022853417Z creating configuration files ... ok
+primary-1  | 2026-12-09T00:15:21.382936577Z running bootstrap script ... ok
+primary-1  | 2026-12-09T00:15:22.718203271Z performing post-bootstrap initialization ... ok
+primary-1  | 2026-12-09T00:15:29.262156281Z initdb: warning: enabling "trust" authentication for local connections
+primary-1  | 2026-12-09T00:15:29.262206022Z initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+primary-1  | 2026-12-09T00:15:29.262265205Z syncing data to disk ... ok
+primary-1  | 2026-12-09T00:15:29.262286435Z 
+primary-1  | 2026-12-09T00:15:29.262289484Z 
+primary-1  | 2026-12-09T00:15:29.262291741Z Success. You can now start the database server using:
+primary-1  | 2026-12-09T00:15:29.262295959Z 
+primary-1  | 2026-12-09T00:15:29.262298387Z     pg_ctl -D /var/lib/postgresql/data -l logfile start
+primary-1  | 2026-12-09T00:15:29.262300668Z 
+primary-1  | 2026-12-09T00:15:29.462295770Z waiting for server to start....2026-12-09 00:15:29.461 UTC [69] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+primary-1  | 2026-12-09T00:15:29.484471000Z 2026-12-09 00:15:29.484 UTC [69] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+primary-1  | 2026-12-09T00:15:29.556962027Z 2026-12-09 00:15:29.556 UTC [78] LOG:  database system was shut down at 2026-12-09 00:15:22 UTC
+primary-1  | 2026-12-09T00:15:29.583111292Z 2026-12-09 00:15:29.582 UTC [69] LOG:  database system is ready to accept connections
+primary-1  | 2026-12-09T00:15:29.611648715Z  done
+primary-1  | 2026-12-09T00:15:29.611683730Z server started
+primary-1  | 2026-12-09T00:15:30.003589951Z CREATE DATABASE
+primary-1  | 2026-12-09T00:15:30.004492971Z 
+primary-1  | 2026-12-09T00:15:30.004520072Z 
+primary-1  | 2026-12-09T00:15:30.004798410Z /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/10-replication.sh
+primary-1  | 2026-12-09T00:15:30.085119648Z CREATE ROLE
+primary-1  | 2026-12-09T00:15:30.086394994Z 
+primary-1  | 2026-12-09T00:15:30.088178118Z 2026-12-09 00:15:30.087 UTC [69] LOG:  received fast shutdown request
+primary-1  | 2026-12-09T00:15:30.101873773Z waiting for server to shut down....2026-12-09 00:15:30.101 UTC [69] LOG:  aborting any active transactions
+primary-1  | 2026-12-09T00:15:30.104925533Z 2026-12-09 00:15:30.104 UTC [69] LOG:  background worker "logical replication launcher" (PID 81) exited with exit code 1
+primary-1  | 2026-12-09T00:15:30.105218078Z 2026-12-09 00:15:30.104 UTC [76] LOG:  shutting down
+primary-1  | 2026-12-09T00:15:30.125200290Z 2026-12-09 00:15:30.124 UTC [76] LOG:  checkpoint starting: shutdown immediate
+primary-1  | 2026-12-09T00:15:31.624447046Z .2026-12-09 00:15:31.623 UTC [76] LOG:  checkpoint complete: wrote 938 buffers (5.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.040 s, sync=1.389 s, total=1.519 s; sync files=305, longest=0.084 s, average=0.005 s; distance=4341 kB, estimate=4341 kB; lsn=0/193EC08, redo lsn=0/193EC08
+primary-1  | 2026-12-09T00:15:31.638128001Z 2026-12-09 00:15:31.637 UTC [69] LOG:  database system is shut down
+primary-1  | 2026-12-09T00:15:31.694650698Z  done
+primary-1  | 2026-12-09T00:15:31.694684522Z server stopped
+primary-1  | 2026-12-09T00:15:31.697386015Z 
+primary-1  | 2026-12-09T00:15:31.697418243Z PostgreSQL init process complete; ready for start up.
+primary-1  | 2026-12-09T00:15:31.697424386Z 
+primary-1  | 2026-12-09T00:15:31.770280661Z 2026-12-09 00:15:31.769 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+primary-1  | 2026-12-09T00:15:31.770897219Z 2026-12-09 00:15:31.770 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+primary-1  | 2026-12-09T00:15:31.770918847Z 2026-12-09 00:15:31.770 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+primary-1  | 2026-12-09T00:15:31.795380207Z 2026-12-09 00:15:31.794 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+primary-1  | 2026-12-09T00:15:31.835773590Z 2026-12-09 00:15:31.835 UTC [101] LOG:  database system was shut down at 2026-12-09 00:15:31 UTC
+primary-1  | 2026-12-09T00:15:31.858784599Z 2026-12-09 00:15:31.858 UTC [1] LOG:  database system is ready to accept connections
+primary-1  | 2026-12-09T00:15:32.932918624Z 2026-12-09 00:15:32.932 UTC [99] LOG:  checkpoint starting: immediate force wait
+primary-1  | 2026-12-09T00:15:33.065503835Z 2026-12-09 00:15:33.065 UTC [99] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.018 s, sync=0.015 s, total=0.134 s; sync files=3, longest=0.008 s, average=0.005 s; distance=6917 kB, estimate=6917 kB; lsn=0/2000080, redo lsn=0/2000028
+primary-1  | 2026-12-09T00:15:43.518251174Z 2026-12-09 00:15:43.517 UTC [1] LOG:  received SIGHUP, reloading configuration files
+primary-1  | 2026-12-09T00:15:43.519885948Z 2026-12-09 00:15:43.519 UTC [1] LOG:  parameter "synchronous_standby_names" changed to "FIRST 1 (booking_standby)"
+primary-1  | 2026-12-09T00:15:47.104805215Z 2026-12-09 00:15:47.104 UTC [134] LOG:  standby "booking_standby" is now a synchronous standby with priority 1
+primary-1  | 2026-12-09T00:15:47.104926265Z 2026-12-09 00:15:47.104 UTC [134] STATEMENT:  START_REPLICATION 0/3000000 TIMELINE 1
+app-1      | 2026-12-09T00:16:51.683046424Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:51.704431661Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:52.347728152Z INFO:     172.20.0.1:46138 - "GET /search?origin=BOI&destination=JFK&date=2027-03-24&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.422926301Z INFO:     172.20.0.1:46132 - "GET /search?origin=LAX&destination=SFO&date=2027-03-13&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.430850189Z INFO:     172.20.0.1:46138 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:52.454349254Z INFO:     172.20.0.1:46132 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:52.462767886Z INFO:     172.20.0.1:46144 - "GET /search?origin=SEA&destination=ATL&date=2027-03-18&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.519530302Z INFO:     172.20.0.1:46138 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:52.527349486Z INFO:     172.20.0.1:46150 - "GET /search?origin=DEN&destination=ORD&date=2027-03-14&passengers=1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.528207219Z INFO:     172.20.0.1:46132 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:52.541773437Z INFO:     172.20.0.1:46144 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:52.560765561Z INFO:     172.20.0.1:46150 - "POST /holds HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:52.574612028Z INFO:     172.20.0.1:46144 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:52.617161425Z INFO:     172.20.0.1:46150 - "POST /bookings HTTP/1.1" 201 Created
+app-1      | 2026-12-09T00:16:52.837103051Z INFO:     172.20.0.1:60514 - "GET /bookings/b_734fc68ef0e4b49f HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.845591134Z INFO:     172.20.0.1:60514 - "GET /bookings/b_2ac4b9e2bdd9ff83 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.854782747Z INFO:     172.20.0.1:60514 - "GET /bookings/b_e23fc2f331c7c219 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.864770565Z INFO:     172.20.0.1:60514 - "GET /bookings/b_253c198078609297 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.874496798Z INFO:     172.20.0.1:60514 - "GET /bookings/b_7982e6a3bd989ed6 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.882465904Z INFO:     172.20.0.1:60514 - "GET /bookings/b_ef6a2539a000db81 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.891066498Z INFO:     172.20.0.1:60514 - "GET /bookings/b_f6fbcecac140bd8b HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.901435520Z INFO:     172.20.0.1:60514 - "GET /bookings/b_0228a2ccf12a4f57 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.912217949Z INFO:     172.20.0.1:60514 - "GET /bookings/b_afdfe9a0eb3ed8f8 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.919630564Z INFO:     172.20.0.1:60514 - "GET /bookings/b_220dbbcfc9377185 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.927663317Z INFO:     172.20.0.1:60514 - "GET /bookings/b_88138830c3cfc7a0 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.935592932Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c5d678d253849efb HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.943208191Z INFO:     172.20.0.1:60514 - "GET /bookings/b_4f8b86ce10391ac7 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.949751858Z INFO:     172.20.0.1:60514 - "GET /bookings/b_3a1dc33648a95381 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.957211023Z INFO:     172.20.0.1:60514 - "GET /bookings/b_880b6d8e90b8da87 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.964987818Z INFO:     172.20.0.1:60514 - "GET /bookings/b_90445ddc301c5bd3 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.971947956Z INFO:     172.20.0.1:60514 - "GET /bookings/b_024b74c2934e3f96 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.979184597Z INFO:     172.20.0.1:60514 - "GET /bookings/b_1526446dd29d466b HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.987541076Z INFO:     172.20.0.1:60514 - "GET /bookings/b_29700e52509a0da7 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:52.995687575Z INFO:     172.20.0.1:60514 - "GET /bookings/b_8bc93491a85b3511 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.003371266Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c5e57d1dbbe394f6 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.011708099Z INFO:     172.20.0.1:60514 - "GET /bookings/b_e58506405e01f31d HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.019010355Z INFO:     172.20.0.1:60514 - "GET /bookings/b_8f811cac84c6a1cc HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.026548463Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c85351036e0f836b HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.033482428Z INFO:     172.20.0.1:60514 - "GET /bookings/b_dee4415ec73ec20e HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.040993652Z INFO:     172.20.0.1:60514 - "GET /bookings/b_55d195fc912e7013 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.048193187Z INFO:     172.20.0.1:60514 - "GET /bookings/b_8e14b01c47d298f2 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.055686341Z INFO:     172.20.0.1:60514 - "GET /bookings/b_10a76230a8fc3e4d HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.066144555Z INFO:     172.20.0.1:60514 - "GET /bookings/b_930130ab146ba8bc HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.073529248Z INFO:     172.20.0.1:60514 - "GET /bookings/b_4cf0792ee6784b93 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.080398408Z INFO:     172.20.0.1:60514 - "GET /bookings/b_45854b62cf87de0c HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.087834799Z INFO:     172.20.0.1:60514 - "GET /bookings/b_ea014afb60d17856 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.096891412Z INFO:     172.20.0.1:60514 - "GET /bookings/b_ecdb5d99f7957991 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.104703923Z INFO:     172.20.0.1:60514 - "GET /bookings/b_1c416764e771dc80 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.113333580Z INFO:     172.20.0.1:60514 - "GET /bookings/b_b1cb77890c66aee5 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.122797137Z INFO:     172.20.0.1:60514 - "GET /bookings/b_568b274083de8193 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.132079233Z INFO:     172.20.0.1:60514 - "GET /bookings/b_f75e89df033e389a HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.141322903Z INFO:     172.20.0.1:60514 - "GET /bookings/b_54acb0db4a34f588 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.149187066Z INFO:     172.20.0.1:60514 - "GET /bookings/b_59781e9038e893be HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.157123261Z INFO:     172.20.0.1:60514 - "GET /bookings/b_b19f25e52c38ceef HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.164176958Z INFO:     172.20.0.1:60514 - "GET /bookings/b_d13e71a835c612aa HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.172114593Z INFO:     172.20.0.1:60514 - "GET /bookings/b_3a61d3b16b67f471 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.178855822Z INFO:     172.20.0.1:60514 - "GET /bookings/b_0908d6e49c107429 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.186339902Z INFO:     172.20.0.1:60514 - "GET /bookings/b_612824d557510f18 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.194062000Z INFO:     172.20.0.1:60514 - "GET /bookings/b_55b83810faa86c6a HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.201165098Z INFO:     172.20.0.1:60514 - "GET /bookings/b_3df831c86081edad HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.208010197Z INFO:     172.20.0.1:60514 - "GET /bookings/b_97e0d6f25e1e4ed8 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.215399267Z INFO:     172.20.0.1:60514 - "GET /bookings/b_6d1381178d4cb16f HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.222950204Z INFO:     172.20.0.1:60514 - "GET /bookings/b_6e93a995ac28db7f HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.230888121Z INFO:     172.20.0.1:60514 - "GET /bookings/b_1c5bf4395bb222d7 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.260752889Z INFO:     172.20.0.1:60514 - "GET /bookings/b_20f1a3b8430af918 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.268619497Z INFO:     172.20.0.1:60514 - "GET /bookings/b_80e94c2d9975cfc7 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.274982480Z INFO:     172.20.0.1:60514 - "GET /bookings/b_20045db62e3b87d7 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.283407475Z INFO:     172.20.0.1:60514 - "GET /bookings/b_78b2ce6087ebf8f1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.291377484Z INFO:     172.20.0.1:60514 - "GET /bookings/b_8f60d0da7648a134 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.298884328Z INFO:     172.20.0.1:60514 - "GET /bookings/b_e4ac58f8381abd45 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.310835787Z INFO:     172.20.0.1:60514 - "GET /bookings/b_e96b95b65d0e6e41 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.320378711Z INFO:     172.20.0.1:60514 - "GET /bookings/b_015451ef2d7ee79b HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.330377609Z INFO:     172.20.0.1:60514 - "GET /bookings/b_8b83c84a3e5ca215 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.338661419Z INFO:     172.20.0.1:60514 - "GET /bookings/b_4eb5b59884dc48b5 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.348260777Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c0e66fd7bf1764f4 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.356953243Z INFO:     172.20.0.1:60514 - "GET /bookings/b_4b21234c6c4ea541 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.364809283Z INFO:     172.20.0.1:60514 - "GET /bookings/b_16dd0b8d5e46c7b1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.371910135Z INFO:     172.20.0.1:60514 - "GET /bookings/b_8775d42d70509d34 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.380548441Z INFO:     172.20.0.1:60514 - "GET /bookings/b_4c4ecbff9d04e0a3 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.387255572Z INFO:     172.20.0.1:60514 - "GET /bookings/b_b4f6c602eb99fd7d HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.394855471Z INFO:     172.20.0.1:60514 - "GET /bookings/b_b9319313b05ef626 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.401619541Z INFO:     172.20.0.1:60514 - "GET /bookings/b_0c2543b3fd79ca1b HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.409517133Z INFO:     172.20.0.1:60514 - "GET /bookings/b_fccfe39aed8373bb HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.418500198Z INFO:     172.20.0.1:60514 - "GET /bookings/b_703f70730c54ee46 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.427364470Z INFO:     172.20.0.1:60514 - "GET /bookings/b_48203c9f6c61f8bf HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.435185073Z INFO:     172.20.0.1:60514 - "GET /bookings/b_49942491b09fef85 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.444685454Z INFO:     172.20.0.1:60514 - "GET /bookings/b_476959bd2b6507f9 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.454605069Z INFO:     172.20.0.1:60514 - "GET /bookings/b_ee1670143c98d8fe HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.464846868Z INFO:     172.20.0.1:60514 - "GET /bookings/b_1c6b0c96db127b6b HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.474501411Z INFO:     172.20.0.1:60514 - "GET /bookings/b_76fae8f315831f24 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.484206361Z INFO:     172.20.0.1:60514 - "GET /bookings/b_b136b8d8da060176 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.494247169Z INFO:     172.20.0.1:60514 - "GET /bookings/b_93ef3ed40e817d3a HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.506016415Z INFO:     172.20.0.1:60514 - "GET /bookings/b_ecf49b252abd6512 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.515687085Z INFO:     172.20.0.1:60514 - "GET /bookings/b_eedca7b48434208b HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.527724675Z INFO:     172.20.0.1:60514 - "GET /bookings/b_1a09cb3752937553 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.536981878Z INFO:     172.20.0.1:60514 - "GET /bookings/b_5ddc901742c474aa HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.547555571Z INFO:     172.20.0.1:60514 - "GET /bookings/b_0259c4197558e8dd HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.555791509Z INFO:     172.20.0.1:60514 - "GET /bookings/b_39f6e3aac222d2ad HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.564107913Z INFO:     172.20.0.1:60514 - "GET /bookings/b_a7677203f09402f9 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.573764837Z INFO:     172.20.0.1:60514 - "GET /bookings/b_12858274b73968b3 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.585327204Z INFO:     172.20.0.1:60514 - "GET /bookings/b_49b5e8a2b5ef4ef7 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.594304483Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c4a3f4d91acad320 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.603172612Z INFO:     172.20.0.1:60514 - "GET /bookings/b_24f016e5c0e12041 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.612190247Z INFO:     172.20.0.1:60514 - "GET /bookings/b_6511bd4155e500a4 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.619516242Z INFO:     172.20.0.1:60514 - "GET /bookings/b_f349685f3e76cd48 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.627357980Z INFO:     172.20.0.1:60514 - "GET /bookings/b_5282ab856bab5ed6 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.637146456Z INFO:     172.20.0.1:60514 - "GET /bookings/b_a9894f57791e7341 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.645542530Z INFO:     172.20.0.1:60514 - "GET /bookings/b_f59d7dbf2ce675fb HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.655411552Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c280f4132d80bd92 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.666092021Z INFO:     172.20.0.1:60514 - "GET /bookings/b_fc6441613bbe98cc HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.678060202Z INFO:     172.20.0.1:60514 - "GET /bookings/b_fa2cf712a8672233 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.686560771Z INFO:     172.20.0.1:60514 - "GET /bookings/b_d5bfc0b8b55090aa HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.695480598Z INFO:     172.20.0.1:60514 - "GET /bookings/b_111e24c897d5d5cb HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.703581890Z INFO:     172.20.0.1:60514 - "GET /bookings/b_fd857a8965af5a97 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.711089699Z INFO:     172.20.0.1:60514 - "GET /bookings/b_46926350fe0a0aef HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.718410441Z INFO:     172.20.0.1:60514 - "GET /bookings/b_bb641fcf2dcac2b3 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.726209557Z INFO:     172.20.0.1:60514 - "GET /bookings/b_7162530ca8965379 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.734927761Z INFO:     172.20.0.1:60514 - "GET /bookings/b_4d1ef3b45d0dddb4 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.744290197Z INFO:     172.20.0.1:60514 - "GET /bookings/b_0281cf9c95e20d04 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.751685079Z INFO:     172.20.0.1:60514 - "GET /bookings/b_cda1719c7d28ca99 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.760004380Z INFO:     172.20.0.1:60514 - "GET /bookings/b_d84c3212ddd20cbb HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.767627568Z INFO:     172.20.0.1:60514 - "GET /bookings/b_6c28e8abdcfffc27 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.775481566Z INFO:     172.20.0.1:60514 - "GET /bookings/b_2d19d01c01146ccc HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.783023181Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c27c7f202a99b5c1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.790265969Z INFO:     172.20.0.1:60514 - "GET /bookings/b_15cb28d86a2ab304 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.797942644Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c3673509ac409153 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.805015906Z INFO:     172.20.0.1:60514 - "GET /bookings/b_13c6ad014a33a463 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.813674922Z INFO:     172.20.0.1:60514 - "GET /bookings/b_f93d5cb9aadd5e7f HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.822939315Z INFO:     172.20.0.1:60514 - "GET /bookings/b_d346adf817859c1f HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.833191747Z INFO:     172.20.0.1:60514 - "GET /bookings/b_50a39fdc73c216ad HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.842546720Z INFO:     172.20.0.1:60514 - "GET /bookings/b_fbd5c82eded320cb HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.852116301Z INFO:     172.20.0.1:60514 - "GET /bookings/b_7533477f0bce58ca HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.862022838Z INFO:     172.20.0.1:60514 - "GET /bookings/b_d5bf980cc066a757 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.871477855Z INFO:     172.20.0.1:60514 - "GET /bookings/b_aed17d04cf77baf1 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.882455071Z INFO:     172.20.0.1:60514 - "GET /bookings/b_87c700e0673e7216 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.892749841Z INFO:     172.20.0.1:60514 - "GET /bookings/b_0616aa3404638698 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.902708777Z INFO:     172.20.0.1:60514 - "GET /bookings/b_eb2aa05d8d5e3a23 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.912126662Z INFO:     172.20.0.1:60514 - "GET /bookings/b_e36ed70430cbe2ef HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.920627304Z INFO:     172.20.0.1:60514 - "GET /bookings/b_bda14d0eb04fec06 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.929185270Z INFO:     172.20.0.1:60514 - "GET /bookings/b_66888dbf5fa022d3 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.938989703Z INFO:     172.20.0.1:60514 - "GET /bookings/b_42213651794b221d HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.948788059Z INFO:     172.20.0.1:60514 - "GET /bookings/b_61b0ee11e0abcbad HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.958117579Z INFO:     172.20.0.1:60514 - "GET /bookings/b_0d935892c57a20ed HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.967444781Z INFO:     172.20.0.1:60514 - "GET /bookings/b_582111c83d9a48d6 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.975543082Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c334419bbaa2ee9b HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.983933795Z INFO:     172.20.0.1:60514 - "GET /bookings/b_527b5b0e770539ad HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:53.993485362Z INFO:     172.20.0.1:60514 - "GET /bookings/b_9552693e91af365d HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.003111965Z INFO:     172.20.0.1:60514 - "GET /bookings/b_91d4ed227a6b37da HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.013767646Z INFO:     172.20.0.1:60514 - "GET /bookings/b_2fa7d3d3b4665d3f HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.037568098Z INFO:     172.20.0.1:60514 - "GET /bookings/b_c6c07134ed012d3f HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.055032342Z INFO:     172.20.0.1:60514 - "GET /bookings/b_4938652646a992d8 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.067330672Z INFO:     172.20.0.1:60514 - "GET /bookings/b_5a2dd07b712bfae5 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.079874244Z INFO:     172.20.0.1:60514 - "GET /bookings/b_49c60a1cbfc4e817 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.091885287Z INFO:     172.20.0.1:60514 - "GET /bookings/b_92e41a2822501571 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.105498829Z INFO:     172.20.0.1:60514 - "GET /bookings/b_490f057b0378d8c6 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.125912479Z INFO:     172.20.0.1:60514 - "GET /bookings/b_8fad801af029f94e HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.144350793Z INFO:     172.20.0.1:60514 - "GET /bookings/b_8be31087dc5ad708 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.184709623Z INFO:     172.20.0.1:60514 - "GET /bookings/b_9e6973153685087d HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.208764705Z INFO:     172.20.0.1:60514 - "GET /bookings/b_ee45e6e8a1afac3d HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.253745082Z INFO:     172.20.0.1:60514 - "GET /bookings/b_1203a74f5acd8693 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.281827753Z INFO:     172.20.0.1:60514 - "GET /bookings/b_8e2231f1dcc2fcf6 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.281863828Z INFO:     172.20.0.1:60514 - "GET /bookings/b_6020adb5d0227f1b HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.293168244Z INFO:     172.20.0.1:60514 - "GET /bookings/b_e259f1620b9b1f60 HTTP/1.1" 200 OK
+app-1      | 2026-12-09T00:16:54.305838945Z INFO:     172.20.0.1:60514 - "GET /bookings/b_2a8d55bf1bea9ce1 HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.323104476Z INFO:     172.20.0.1:60514 - "GET /bookings/b_3c266a184da1141e HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.342092115Z INFO:     172.20.0.1:60514 - "GET /bookings/b_ee91cb1c1da957f2 HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.351054440Z INFO:     172.20.0.1:60514 - "GET /bookings/b_3ef8dcb666b6a92e HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.368987740Z INFO:     172.20.0.1:60514 - "GET /bookings/b_5f10caebe00d7d94 HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.388170617Z INFO:     172.20.0.1:60514 - "GET /bookings/b_86a363903a09d0a7 HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.402260789Z INFO:     172.20.0.1:60514 - "GET /bookings/b_9bcda3d085b15f43 HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.413796393Z INFO:     172.20.0.1:60514 - "GET /bookings/b_ab1dbd69ac9c1ffe HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.434103471Z INFO:     172.20.0.1:60514 - "GET /bookings/b_ccb74744d3f4b55a HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.445659365Z INFO:     172.20.0.1:60514 - "GET /bookings/b_7b26c405ea309883 HTTP/1.1" 200 OK
+app-1         | 2026-12-09T00:16:54.463309640Z INFO:     172.20.0.1:60514 - "GET /bookings/b_be47241da9c8457f HTTP/1.1" 200 OK
+standby-1     | 2026-12-09T00:15:36.449801450Z 2026-12-09 00:15:36.449 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+standby-1     | 2026-12-09T00:15:36.450103471Z 2026-12-09 00:15:36.449 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+standby-1     | 2026-12-09T00:15:36.450116667Z 2026-12-09 00:15:36.449 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+standby-1     | 2026-12-09T00:15:36.465682755Z 2026-12-09 00:15:36.465 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+standby-1     | 2026-12-09T00:15:36.482431823Z 2026-12-09 00:15:36.482 UTC [29] LOG:  database system was interrupted; last known up at 2026-12-09 00:15:33 UTC
+standby-1     | 2026-12-09T00:15:37.673394107Z 2026-12-09 00:15:37.672 UTC [37] FATAL:  the database system is starting up
+standby-1     | 2026-12-09T00:15:39.311505596Z 2026-12-09 00:15:39.311 UTC [29] LOG:  starting backup recovery with redo LSN 0/2000028, checkpoint LSN 0/2000080, on timeline ID 1
+standby-1     | 2026-12-09T00:15:39.311530614Z 2026-12-09 00:15:39.311 UTC [29] LOG:  entering standby mode
+standby-1     | 2026-12-09T00:15:39.707596841Z 2026-12-09 00:15:39.707 UTC [29] LOG:  redo starts at 0/2000028
+standby-1     | 2026-12-09T00:15:39.869146522Z 2026-12-09 00:15:39.868 UTC [45] FATAL:  the database system is not yet accepting connections
+standby-1     | 2026-12-09T00:15:39.869192674Z 2026-12-09 00:15:39.868 UTC [45] DETAIL:  Consistent recovery state has not been yet reached.
+standby-1     | 2026-12-09T00:15:39.897544041Z 2026-12-09 00:15:39.897 UTC [29] LOG:  completed backup recovery with redo LSN 0/2000028 and end LSN 0/2000120
+standby-1     | 2026-12-09T00:15:39.897578064Z 2026-12-09 00:15:39.897 UTC [29] LOG:  consistent recovery state reached at 0/2000120
+standby-1     | 2026-12-09T00:15:39.897801602Z 2026-12-09 00:15:39.897 UTC [1] LOG:  database system is ready to accept read-only connections
+standby-1     | 2026-12-09T00:15:40.051454785Z 2026-12-09 00:15:40.051 UTC [46] LOG:  started streaming WAL from primary at 0/3000000 on timeline 1
+standby-1     | 2026-12-09T00:16:31.719483456Z 2026-12-09 00:16:31.718 UTC [46] FATAL:  could not receive data from WAL stream: server closed the connection unexpectedly
+standby-1     | 2026-12-09T00:16:31.719551457Z 		This probably means the server terminated abnormally
+standby-1     | 2026-12-09T00:16:31.719557438Z 		before or while processing the request.
+standby-1     | 2026-12-09T00:16:31.720864520Z 2026-12-09 00:16:31.720 UTC [29] LOG:  invalid record length at 0/5604378: expected at least 24, got 0
+standby-1     | 2026-12-09T00:16:31.730108855Z 2026-12-09 00:16:31.729 UTC [234] FATAL:  could not connect to the primary server: connection to server at "primary" (172.20.0.2), port 5432 failed: Connection refused
+standby-1     | 2026-12-09T00:16:31.730143158Z 		Is the server running on that host and accepting TCP/IP connections?
+standby-1     | 2026-12-09T00:16:31.730460647Z 2026-12-09 00:16:31.730 UTC [29] LOG:  waiting for WAL to become available at 0/5604390
+standby-1     | 2026-12-09T00:16:32.389449166Z 2026-12-09 00:16:32.388 UTC [29] LOG:  received promote request
+catalog1-1    | 2026-12-09T00:15:21.387286886Z The files belonging to this database system will be owned by user "postgres".
+standby-1     | 2026-12-09T00:16:32.389490517Z 2026-12-09 00:16:32.389 UTC [29] LOG:  redo done at 0/5604350 system usage: CPU: user: 0.54 s, system: 0.12 s, elapsed: 52.68 s
+catalog1-1    | 2026-12-09T00:15:21.387335762Z This user must also own the server process.
+catalog1-1    | 2026-12-09T00:15:21.387341958Z 
+catalog1-1    | 2026-12-09T00:15:21.387344791Z The database cluster will be initialized with locale "en_US.utf8".
+catalog1-1    | 2026-12-09T00:15:21.387347538Z The default database encoding has accordingly been set to "UTF8".
+catalog1-1    | 2026-12-09T00:15:21.387350194Z The default text search configuration will be set to "english".
+catalog1-1    | 2026-12-09T00:15:21.387354156Z 
+catalog1-1    | 2026-12-09T00:15:21.387356818Z Data page checksums are disabled.
+catalog1-1    | 2026-12-09T00:15:21.387452794Z 
+catalog1-1    | 2026-12-09T00:15:21.387711133Z fixing permissions on existing directory /var/lib/postgresql/data ... ok
+catalog1-1    | 2026-12-09T00:15:21.396253850Z creating subdirectories ... ok
+catalog1-1    | 2026-12-09T00:15:21.396524036Z selecting dynamic shared memory implementation ... posix
+catalog1-1    | 2026-12-09T00:15:21.421735689Z selecting default "max_connections" ... 100
+catalog1-1    | 2026-12-09T00:15:21.468551533Z selecting default "shared_buffers" ... 128MB
+catalog1-1    | 2026-12-09T00:15:21.499981333Z selecting default time zone ... Etc/UTC
+catalog1-1    | 2026-12-09T00:15:21.501078756Z creating configuration files ... ok
+catalog1-1    | 2026-12-09T00:15:22.008893919Z running bootstrap script ... ok
+catalog1-1    | 2026-12-09T00:15:23.452696940Z performing post-bootstrap initialization ... ok
+catalog1-1    | 2026-12-09T00:15:31.392888254Z syncing data to disk ... ok
+catalog1-1    | 2026-12-09T00:15:31.392931885Z 
+catalog1-1    | 2026-12-09T00:15:31.392935711Z 
+catalog1-1    | 2026-12-09T00:15:31.392937970Z Success. You can now start the database server using:
+catalog1-1    | 2026-12-09T00:15:31.392937604Z initdb: warning: enabling "trust" authentication for local connections
+catalog1-1    | 2026-12-09T00:15:31.392940887Z 
+catalog1-1    | 2026-12-09T00:15:31.392950630Z initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+catalog1-1    | 2026-12-09T00:15:31.392953916Z     pg_ctl -D /var/lib/postgresql/data -l logfile start
+catalog1-1    | 2026-12-09T00:15:31.392962716Z 
+catalog1-1    | 2026-12-09T00:15:31.495127620Z waiting for server to start....2026-12-09 00:15:31.494 UTC [78] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+catalog1-1    | 2026-12-09T00:15:31.504097642Z 2026-12-09 00:15:31.503 UTC [78] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+catalog1-1    | 2026-12-09T00:15:31.548123895Z 2026-12-09 00:15:31.547 UTC [81] LOG:  database system was shut down at 2026-12-09 00:15:23 UTC
+catalog1-1    | 2026-12-09T00:15:31.572282938Z 2026-12-09 00:15:31.571 UTC [78] LOG:  database system is ready to accept connections
+catalog1-1    | 2026-12-09T00:15:31.643501400Z  done
+catalog1-1    | 2026-12-09T00:15:31.643542421Z server started
+catalog1-1    | 2026-12-09T00:15:32.055030606Z CREATE DATABASE
+catalog1-1    | 2026-12-09T00:15:32.056831873Z 
+catalog1-1    | 2026-12-09T00:15:32.056871045Z 
+catalog1-1    | 2026-12-09T00:15:32.056991050Z /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+catalog1-1    | 2026-12-09T00:15:32.057009319Z 
+sync-ready-1  | 2026-12-09T00:15:43.551961936Z {
+catalog-setup-1  | 2026-12-09T00:16:10.687907167Z {
+catalog-setup-1  | 2026-12-09T00:16:10.687975182Z   "years": [
+catalog-setup-1  | 2026-12-09T00:16:10.687979999Z     2027
+catalog-setup-1  | 2026-12-09T00:16:10.687981568Z   ],
+catalog-setup-1  | 2026-12-09T00:16:10.687983615Z   "files": [
+catalog-setup-1  | 2026-12-09T00:16:10.687984925Z     {
+catalog-setup-1  | 2026-12-09T00:16:10.687986388Z       "name": "flights-2027.csv",
+catalog-setup-1  | 2026-12-09T00:16:10.687988847Z       "year": 2027,
+catalog-setup-1  | 2026-12-09T00:16:10.687991015Z       "rows": 175224,
+catalog-setup-1  | 2026-12-09T00:16:10.687992375Z       "sha256": "7b2f6f20a73458eb225822d843319bdbd16fb2dd2440af4058df4074e0f4aea8"
+catalog-setup-1  | 2026-12-09T00:16:10.687994218Z     }
+catalog-setup-1  | 2026-12-09T00:16:10.687995548Z   ],
+catalog-setup-1  | 2026-12-09T00:16:10.687997015Z   "rows": 175224,
+catalog-setup-1  | 2026-12-09T00:16:10.687999474Z   "fingerprint": "bb15923e812cace12cb5847f117943b0ee2a4ac4fdefe80aa0f405383a9ea0b2",
+catalog-setup-1  | 2026-12-09T00:16:10.688001552Z   "layout": "split",
+catalog-setup-1  | 2026-12-09T00:16:10.688003827Z   "node_rows": [
+catalog-setup-1  | 2026-12-09T00:16:10.688005881Z     54236,
+catalog-setup-1  | 2026-12-09T00:16:10.688008258Z     120988
+catalog-setup-1  | 2026-12-09T00:16:10.688010246Z   ],
+catalog-setup-1  | 2026-12-09T00:16:10.688012416Z   "origins": [
+catalog-setup-1  | 2026-12-09T00:16:10.688014535Z     [
+catalog-setup-1  | 2026-12-09T00:16:10.688016512Z       "BOI",
+catalog-setup-1  | 2026-12-09T00:16:10.688018623Z       "BOS",
+catalog-setup-1  | 2026-12-09T00:16:10.688020654Z       "LAS",
+catalog-setup-1  | 2026-12-09T00:16:10.688080670Z       "MSP",
+catalog-setup-1  | 2026-12-09T00:16:10.688091731Z       "PDX",
+catalog-setup-1  | 2026-12-09T00:16:10.688094714Z       "PHX",
+catalog-setup-1  | 2026-12-09T00:16:10.688096955Z       "SFO",
+catalog-setup-1  | 2026-12-09T00:16:10.688102333Z       "SLC"
+catalog-setup-1  | 2026-12-09T00:16:10.688106234Z     ],
+catalog-setup-1  | 2026-12-09T00:16:10.688108404Z     [
+catalog-setup-1  | 2026-12-09T00:16:10.688110541Z       "ATL",
+catalog-setup-1  | 2026-12-09T00:16:10.688113011Z       "DEN",
+catalog-setup-1  | 2026-12-09T00:16:10.688115158Z       "DFW",
+catalog-setup-1  | 2026-12-09T00:16:10.688117187Z       "JFK",
+catalog-setup-1  | 2026-12-09T00:16:10.688119236Z       "LAX",
+catalog-setup-1  | 2026-12-09T00:16:10.688121278Z       "ORD",
+catalog-setup-1  | 2026-12-09T00:16:10.688124577Z       "SEA"
+catalog-setup-1  | 2026-12-09T00:16:10.688125913Z     ]
+catalog1-1    | 2026-12-09T00:15:32.060677147Z waiting for server to shut down....2026-12-09 00:15:32.060 UTC [78] LOG:  received fast shutdown request
+catalog2-1       | 2026-12-09T00:15:22.033851413Z The files belonging to this database system will be owned by user "postgres".
+catalog2-1       | 2026-12-09T00:15:22.033900809Z This user must also own the server process.
+catalog2-1       | 2026-12-09T00:15:22.033907039Z 
+catalog2-1       | 2026-12-09T00:15:22.033909754Z The database cluster will be initialized with locale "en_US.utf8".
+catalog2-1       | 2026-12-09T00:15:22.033912565Z The default database encoding has accordingly been set to "UTF8".
+catalog2-1       | 2026-12-09T00:15:22.033915148Z The default text search configuration will be set to "english".
+catalog2-1       | 2026-12-09T00:15:22.033918944Z 
+catalog2-1       | 2026-12-09T00:15:22.033921675Z Data page checksums are disabled.
+catalog2-1       | 2026-12-09T00:15:22.033934057Z 
+catalog2-1       | 2026-12-09T00:15:22.033936928Z fixing permissions on existing directory /var/lib/postgresql/data ... ok
+catalog2-1       | 2026-12-09T00:15:22.041484974Z creating subdirectories ... ok
+catalog2-1       | 2026-12-09T00:15:22.041518376Z selecting dynamic shared memory implementation ... posix
+catalog2-1       | 2026-12-09T00:15:22.073894367Z selecting default "max_connections" ... 100
+catalog2-1       | 2026-12-09T00:15:22.120215035Z selecting default "shared_buffers" ... 128MB
+catalog2-1       | 2026-12-09T00:15:22.152731544Z selecting default time zone ... Etc/UTC
+catalog2-1       | 2026-12-09T00:15:22.153653183Z creating configuration files ... ok
+catalog2-1       | 2026-12-09T00:15:22.644216155Z running bootstrap script ... ok
+catalog2-1       | 2026-12-09T00:15:23.883942747Z performing post-bootstrap initialization ... ok
+catalog2-1       | 2026-12-09T00:15:31.343482346Z syncing data to disk ... ok
+catalog2-1       | 2026-12-09T00:15:31.345422451Z 
+catalog2-1       | 2026-12-09T00:15:31.345456623Z 
+catalog2-1       | 2026-12-09T00:15:31.345460436Z Success. You can now start the database server using:
+catalog2-1       | 2026-12-09T00:15:31.345463632Z 
+catalog2-1       | 2026-12-09T00:15:31.345466058Z     pg_ctl -D /var/lib/postgresql/data -l logfile start
+catalog2-1       | 2026-12-09T00:15:31.345468456Z 
+catalog2-1       | 2026-12-09T00:15:31.345486431Z initdb: warning: enabling "trust" authentication for local connections
+catalog2-1       | 2026-12-09T00:15:31.345490622Z initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+catalog2-1       | 2026-12-09T00:15:31.477842699Z waiting for server to start....2026-12-09 00:15:31.477 UTC [77] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+catalog2-1       | 2026-12-09T00:15:31.495754203Z 2026-12-09 00:15:31.495 UTC [77] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+catalog2-1       | 2026-12-09T00:15:31.534229593Z 2026-12-09 00:15:31.533 UTC [80] LOG:  database system was shut down at 2026-12-09 00:15:23 UTC
+catalog2-1       | 2026-12-09T00:15:31.558861718Z 2026-12-09 00:15:31.558 UTC [77] LOG:  database system is ready to accept connections
+catalog2-1       | 2026-12-09T00:15:31.621308277Z  done
+catalog2-1       | 2026-12-09T00:15:31.621353830Z server started
+catalog2-1       | 2026-12-09T00:15:32.028630086Z CREATE DATABASE
+catalog2-1       | 2026-12-09T00:15:32.029469319Z 
+catalog2-1       | 2026-12-09T00:15:32.029490160Z 
+catalog2-1       | 2026-12-09T00:15:32.029967634Z /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+catalog2-1       | 2026-12-09T00:15:32.030000125Z 
+catalog2-1       | 2026-12-09T00:15:32.033264055Z waiting for server to shut down...2026-12-09 00:15:32.032 UTC [77] LOG:  received fast shutdown request
+catalog2-1       | 2026-12-09T00:15:32.059371343Z .2026-12-09 00:15:32.058 UTC [77] LOG:  aborting any active transactions
+catalog2-1       | 2026-12-09T00:15:32.066326253Z 2026-12-09 00:15:32.065 UTC [77] LOG:  background worker "logical replication launcher" (PID 83) exited with exit code 1
+catalog2-1       | 2026-12-09T00:15:32.067569127Z 2026-12-09 00:15:32.067 UTC [78] LOG:  shutting down
+catalog2-1       | 2026-12-09T00:15:32.078865193Z 2026-12-09 00:15:32.078 UTC [78] LOG:  checkpoint starting: shutdown immediate
+catalog2-1       | 2026-12-09T00:15:33.191472913Z .2026-12-09 00:15:33.191 UTC [78] LOG:  checkpoint complete: wrote 934 buffers (5.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.048 s, sync=1.014 s, total=1.123 s; sync files=301, longest=0.125 s, average=0.004 s; distance=4329 kB, estimate=4329 kB; lsn=0/193BDE0, redo lsn=0/193BDE0
+catalog2-1       | 2026-12-09T00:15:33.199057520Z 2026-12-09 00:15:33.198 UTC [77] LOG:  database system is shut down
+catalog2-1       | 2026-12-09T00:15:33.236387369Z  done
+catalog2-1       | 2026-12-09T00:15:33.236422347Z server stopped
+catalog2-1       | 2026-12-09T00:15:33.238758462Z 
+catalog2-1       | 2026-12-09T00:15:33.238792219Z PostgreSQL init process complete; ready for start up.
+catalog2-1       | 2026-12-09T00:15:33.238796762Z 
+catalog2-1       | 2026-12-09T00:15:33.297398545Z 2026-12-09 00:15:33.297 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+catalog2-1       | 2026-12-09T00:15:33.297966426Z 2026-12-09 00:15:33.297 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+catalog2-1       | 2026-12-09T00:15:33.297980785Z 2026-12-09 00:15:33.297 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+catalog2-1       | 2026-12-09T00:15:33.465561688Z 2026-12-09 00:15:33.465 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+catalog2-1       | 2026-12-09T00:15:33.627809505Z 2026-12-09 00:15:33.627 UTC [100] LOG:  database system was shut down at 2026-12-09 00:15:33 UTC
+catalog2-1       | 2026-12-09T00:15:33.628225717Z 2026-12-09 00:15:33.627 UTC [101] FATAL:  the database system is starting up
+catalog2-1       | 2026-12-09T00:15:33.652331576Z 2026-12-09 00:15:33.651 UTC [1] LOG:  database system is ready to accept connections
+standby-1     | 2026-12-09T00:16:32.389500395Z 2026-12-09 00:16:32.389 UTC [29] LOG:  last completed transaction was at log time 2026-12-09 00:16:31.517844+00
+standby-1        | 2026-12-09T00:16:32.411392819Z 2026-12-09 00:16:32.410 UTC [29] LOG:  selected new timeline ID: 2
+standby-1        | 2026-12-09T00:16:32.657217424Z 2026-12-09 00:16:32.656 UTC [29] LOG:  archive recovery complete
+standby-1        | 2026-12-09T00:16:32.688265650Z 2026-12-09 00:16:32.687 UTC [27] LOG:  checkpoint starting: force
+standby-1        | 2026-12-09T00:16:32.692903834Z 2026-12-09 00:16:32.692 UTC [1] LOG:  database system is ready to accept connections
+standby-1        | 2026-12-09T00:16:32.744254850Z 2026-12-09 00:16:32.743 UTC [1] LOG:  received SIGHUP, reloading configuration files
+sync-ready-1     | 2026-12-09T00:15:43.552075273Z   "primary": {
+sync-ready-1     | 2026-12-09T00:15:43.552086777Z     "recovery": false,
+sync-ready-1     | 2026-12-09T00:15:43.552095626Z     "cluster": "project3_booking_primary",
+sync-ready-1     | 2026-12-09T00:15:43.552102749Z     "synchronous_commit": "remote_apply",
+sync-ready-1     | 2026-12-09T00:15:43.552107824Z     "synchronous_standby_names": "FIRST 1 (booking_standby)",
+sync-ready-1     | 2026-12-09T00:15:43.552111194Z     "fsync": "on",
+sync-ready-1     | 2026-12-09T00:15:43.552113701Z     "full_page_writes": "on",
+sync-ready-1     | 2026-12-09T00:15:43.552117061Z     "system_identifier": "7717091242222391334"
+sync-ready-1     | 2026-12-09T00:15:43.552119315Z   },
+sync-ready-1     | 2026-12-09T00:15:43.552121768Z   "standby": {
+sync-ready-1     | 2026-12-09T00:15:43.552124040Z     "recovery": true,
+sync-ready-1     | 2026-12-09T00:15:43.552126230Z     "cluster": "project3_booking_standby",
+sync-ready-1     | 2026-12-09T00:15:43.552128626Z     "system_identifier": "7717091242222391334"
+sync-ready-1     | 2026-12-09T00:15:43.552131086Z   },
+sync-ready-1     | 2026-12-09T00:15:43.552133629Z   "replicas": [
+sync-ready-1     | 2026-12-09T00:15:43.552136872Z     {
+sync-ready-1     | 2026-12-09T00:15:43.552140162Z       "application_name": "booking_standby",
+sync-ready-1     | 2026-12-09T00:15:43.552143150Z       "state": "streaming",
+sync-ready-1     | 2026-12-09T00:15:43.552146269Z       "sync_state": "sync",
+sync-ready-1     | 2026-12-09T00:15:43.552149024Z       "flush_lsn": "0/3000000",
+sync-ready-1     | 2026-12-09T00:15:43.552152170Z       "replay_lsn": "0/3000000"
+sync-ready-1     | 2026-12-09T00:15:43.552155821Z     }
+sync-ready-1     | 2026-12-09T00:15:43.552158966Z   ]
+sync-ready-1     | 2026-12-09T00:15:43.552161897Z }
+catalog-setup-1  | 2026-12-09T00:16:10.688127237Z   ]
+catalog1-1       | 2026-12-09T00:15:32.071992159Z 2026-12-09 00:15:32.070 UTC [78] LOG:  aborting any active transactions
+catalog1-1       | 2026-12-09T00:15:32.074171770Z 2026-12-09 00:15:32.073 UTC [78] LOG:  background worker "logical replication launcher" (PID 84) exited with exit code 1
+catalog1-1       | 2026-12-09T00:15:32.076215915Z 2026-12-09 00:15:32.075 UTC [79] LOG:  shutting down
+catalog1-1       | 2026-12-09T00:15:32.084344938Z 2026-12-09 00:15:32.084 UTC [79] LOG:  checkpoint starting: shutdown immediate
+catalog1-1       | 2026-12-09T00:15:33.222826234Z .2026-12-09 00:15:33.222 UTC [79] LOG:  checkpoint complete: wrote 934 buffers (5.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.179 s, sync=0.910 s, total=1.147 s; sync files=301, longest=0.074 s, average=0.004 s; distance=4329 kB, estimate=4329 kB; lsn=0/193BDE0, redo lsn=0/193BDE0
+catalog1-1       | 2026-12-09T00:15:33.230882528Z 2026-12-09 00:15:33.230 UTC [78] LOG:  database system is shut down
+catalog1-1       | 2026-12-09T00:15:33.263500331Z  done
+catalog1-1       | 2026-12-09T00:15:33.263528508Z server stopped
+catalog1-1       | 2026-12-09T00:15:33.266267561Z 
+catalog1-1       | 2026-12-09T00:15:33.266302624Z PostgreSQL init process complete; ready for start up.
+catalog1-1       | 2026-12-09T00:15:33.266307420Z 
+catalog1-1       | 2026-12-09T00:15:33.386457796Z 2026-12-09 00:15:33.386 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+catalog1-1       | 2026-12-09T00:15:33.386948036Z 2026-12-09 00:15:33.386 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+catalog1-1       | 2026-12-09T00:15:33.386964926Z 2026-12-09 00:15:33.386 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+catalog1-1       | 2026-12-09T00:15:33.521181140Z 2026-12-09 00:15:33.520 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+catalog1-1       | 2026-12-09T00:15:33.638854361Z 2026-12-09 00:15:33.638 UTC [101] LOG:  database system was shut down at 2026-12-09 00:15:33 UTC
+catalog1-1       | 2026-12-09T00:15:33.659084575Z 2026-12-09 00:15:33.658 UTC [1] LOG:  database system is ready to accept connections
+catalog-setup-1  | 2026-12-09T00:16:10.688128771Z }

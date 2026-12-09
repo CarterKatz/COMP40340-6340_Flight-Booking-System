@@ -19,4 +19,4 @@ All response hashes match across layouts.
 
 Warm caches; one full warmup per run; fixed concurrency; HTTP time excludes client queue wait.
 Two catalog nodes have twice the aggregate catalog CPU/memory. All containers share a host.
-This is a read-only scale experiment, separate from Flight Control tests 2â€“5.
+This is a read-only scale experiment, separate from Flight Control tests 2–5.
