@@ -13,10 +13,14 @@ runs **tests 2, 3, 4, 5 in that order**, first on Project 2, then Project 3. Bot
 use seed 4340 and the same unmodified Flight Control source. Each test resets
 only its target experiment airline. Expect roughly twenty to thirty minutes.
 
-The baseline is commit `aa047b327e0a28ac4fec88f7a0741a9dc9979979`, originally
-preserved as `p2/baseline`. It is exported without modifying the current branch,
-and all exported files are hashed. Its original application, database schema,
-catalog and restart behavior are retained. The baseline API is on port 18082.
+The baseline is commit `454ec25aa9037e94d19242a6e694ef76d38916c1` on
+`p2/baseline-nokey`: the submitted Project 2 commit `aa047b3` (`p2/baseline`)
+plus one change, removing the API key check that the updated Flight Control
+grader no longer satisfies. `git diff p2/baseline p2/baseline-nokey` shows
+that only `app/main.py` changed. It is exported without modifying the current
+branch, and all exported files are hashed. Apart from the key check, its
+application, database schema, catalog and restart behavior are unchanged
+from Project 2. The baseline API is on port 18082.
 Project 3 uses the synchronous replication lab on 18081 with the split 2027
 catalog; synchronous state is checked before and after each test.
 

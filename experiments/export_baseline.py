@@ -7,11 +7,11 @@ from pathlib import Path
 import subprocess
 import tarfile
 
-PINNED_COMMIT="aa047b327e0a28ac4fec88f7a0741a9dc9979979"
+PINNED_COMMIT="454ec25aa9037e94d19242a6e694ef76d38916c1"
 
 def export():
     root = Path(__file__).resolve().parents[1]
-    ref = "p2/baseline"
+    ref = "p2/baseline-nokey"
     resolved=subprocess.run(["git","rev-parse","--verify",ref],capture_output=True,text=True)
     # Fresh clones have the commit but may not have a local tracking branch.
     commit=resolved.stdout.strip() if resolved.returncode==0 else PINNED_COMMIT
