@@ -1,0 +1,47 @@
+{
+  "test": 4,
+  "seed": 4340,
+  "exit_code": 0,
+  "elapsed_seconds": 200.15816510400055,
+  "metadata": {
+    "label": "p2",
+    "application": {
+      "ref": "p2/baseline-nokey",
+      "commit": "454ec25aa9037e94d19242a6e694ef76d38916c1",
+      "dirty": false,
+      "files": {
+        "app/admin.py": "a459f5ea6e9c19a30fa0213a68b7e24e6d928e6944ec21125b95789227b3930f",
+        "app/bookings.py": "ee6329bca7d5af4efc7178bad2868a814e14a6c0c7547bd992b91eccb49ba5a1",
+        "app/db.py": "4b3b5f48cf5de37aaefb2f7e7b1fa33749d5c7204baac5b40e3ee3544565a02d",
+        "app/errors.py": "d74d00580cd6968c4836c1a4c46ef6613dd5f78b63fd002adbf19274340a24d2",
+        "app/gradio_ui.py": "bd2647ba0c36fb6d3edc0df9c8e372079e0060f52390466417c1e9b14ad5aeb2",
+        "app/holds.py": "a39df6c201208acb37fcf81dec5e0a3330c08e9d1c0bbebd46340f1612813840",
+        "app/main.py": "ca5b508eab8832e5f46e81fd498065797d5ac49ee77fbb8551d522c541815dae",
+        "app/search.py": "ccf17b247758a366686e565846f550309a26aeab104f5b4f5dfa178d90c02af3",
+        "app/search_routes.py": "f0c12fc5faf56658bf420246e0b244b9bfc748120db3cb3942446cc78d3e6fcc",
+        "db/01_schema.sql": "af67e38bc36812f1411574f2d8b92383224e9d5542295c345acf05c7a524cf16",
+        "db/flights.csv": "7b2f6f20a73458eb225822d843319bdbd16fb2dd2440af4058df4074e0f4aea8",
+        "Dockerfile": "1b19a268afae7ee2ce8815dfae650d937f671c333ec4f4e6f054ed8202c5394d",
+        "requirements.txt": "cefebc51ea4d5205cc346c92db0e25176486ebbd27d816b9ecaca91b7a249dbd"
+      },
+      "source_sha256": "c0f5003b7d52a48eeb62c7109572ef638d5f0c652305baeeacf534565dc8a0d7"
+    },
+    "postgres_version": "PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "catalog": {
+      "years": [
+        2027
+      ],
+      "rows": 175224
+    },
+    "client": {
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+      "python": "3.12.16",
+      "httpx": "0.29.0",
+      "psycopg": "3.3.10",
+      "container": true
+    },
+    "grader_sha256": "ad044316ddffee98f75c29bf3373c6c7fcf89d4e4fd574a4ae3319ae3a9e79ec"
+  },
+  "synchronous_state_before": null,
+  "synchronous_state_after": null
+}

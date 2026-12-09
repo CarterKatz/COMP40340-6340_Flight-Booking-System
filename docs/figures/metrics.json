@@ -30,17 +30,18 @@
   "flightcontrol": {
     "seed": 4340,
     "p2_scores": [
-      0.5,
+      0.0,
       1.0,
       1.0,
       1.0
     ],
     "p3_scores": [
-      0.5,
+      0.0,
       1.0,
       1.0,
       1.0
-    ]
+    ],
+    "rush_steps": "not available: test 2 stopped at the 15-minute limit"
   },
   "recovery": [
     {

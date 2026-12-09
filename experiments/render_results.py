@@ -80,6 +80,10 @@ def flightcontrol(p2, p3, output):
     ax.set_title(f"Project 2 vs. Project 3: same grader, seed {first['seed']}")
     ax.spines[["top","right"]].set_visible(False)
     save(fig,output,"flightcontrol-scores")
+    if not all("steps" in series[0] for series in results):
+        return dict(seed=first["seed"], p2_scores=[r["score"] for r in results[0]],
+                p3_scores=[r["score"] for r in results[1]],
+                rush_steps="not available: test 2 stopped at the 15-minute limit")
     fig, axes = plt.subplots(1,2,figsize=(10,4))
     for series,label,color in [(results[0][0],"Project 2","#3767a6"),(results[1][0],"Project 3","#c46e27")]:
         steps=series["steps"]

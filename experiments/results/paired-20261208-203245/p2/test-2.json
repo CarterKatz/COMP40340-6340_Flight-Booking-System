@@ -1,0 +1,8 @@
+{
+  "score": 0.0,
+  "gates_ok": false,
+  "gates": [
+    "the test did not finish within 15 minutes"
+  ],
+  "summary": "stopped after 15 minutes"
+}
