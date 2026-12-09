@@ -73,7 +73,7 @@ def run(args):
         print(f"Starting {args.label} test {number}, seed {args.seed}", flush=True)
         start = time.monotonic()
         command = [sys.executable, "-c", "from flightcontrol import main; main()", "test",
-                   "--url", args.url, "--key", "dev-key", "--test", str(number),
+                   "--url", args.url, "--test", str(number),
                    "--seed", str(args.seed), "--json"]
         raw = args.output / f"test-{number}.json"
         stderr = args.output / f"test-{number}.stderr.txt"
