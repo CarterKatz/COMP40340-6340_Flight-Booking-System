@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T14:34:30.778534</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #f7f9fc"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 64.8 314.64 
+L 306 314.64 
+Q 314.64 314.64 314.64 306 
+L 314.64 223.2 
+Q 314.64 214.56 306 214.56 
+L 64.8 214.56 
+Q 56.16 214.56 56.16 223.2 
+L 56.16 306 
+Q 56.16 314.64 64.8 314.64 
+z
+" clip-path="url(#p298874b32a)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 381.6 314.64 
+L 666 314.64 
+Q 674.64 314.64 674.64 306 
+L 674.64 223.2 
+Q 674.64 214.56 666 214.56 
+L 381.6 214.56 
+Q 372.96 214.56 372.96 223.2 
+L 372.96 306 
+Q 372.96 314.64 381.6 314.64 
+z
+" clip-path="url(#p298874b32a)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 318.80061 266.4 
+Q 343.798974 266.4 366.56127 266.4 
+" clip-path="url(#p298874b32a)" style="fill: none; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 358.96127 262.6 
+L 366.56127 266.4 
+L 358.96127 270.2 
+z
+" clip-path="url(#p298874b32a)" style="fill: #487da8; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 745.2 278.64 
+L 1076.4 278.64 
+Q 1085.04 278.64 1085.04 270 
+L 1085.04 201.6 
+Q 1085.04 192.96 1076.4 192.96 
+L 745.2 192.96 
+Q 736.56 192.96 736.56 201.6 
+L 736.56 270 
+Q 736.56 278.64 745.2 278.64 
+z
+" clip-path="url(#p298874b32a)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 745.2 404.64 
+L 1076.4 404.64 
+Q 1085.04 404.64 1085.04 396 
+L 1085.04 327.6 
+Q 1085.04 318.96 1076.4 318.96 
+L 745.2 318.96 
+Q 736.56 318.96 736.56 327.6 
+L 736.56 396 
+Q 736.56 404.64 745.2 404.64 
+z
+" clip-path="url(#p298874b32a)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 678.631641 261.998657 
+Q 705.598488 250.200662 730.516745 239.298924 
+" clip-path="url(#p298874b32a)" style="fill: none; stroke: #007f78; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 722.030838 238.863749 
+L 730.516745 239.298924 
+L 725.077061 245.826545 
+z
+" clip-path="url(#p298874b32a)" style="fill: #007f78; stroke: #007f78; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 677.975977 286.016968 
+Q 705.599951 323.999933 731.908734 360.174509 
+" clip-path="url(#p298874b32a)" style="fill: none; stroke: #a46512; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 730.511826 351.793062 
+L 731.908734 360.174509 
+L 724.365432 356.263167 
+z
+" clip-path="url(#p298874b32a)" style="fill: #a46512; stroke: #a46512; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 72 534.24 
+L 1072.8 534.24 
+Q 1081.44 534.24 1081.44 525.6 
+L 1081.44 457.2 
+Q 1081.44 448.56 1072.8 448.56 
+L 72 448.56 
+Q 63.36 448.56 63.36 457.2 
+L 63.36 525.6 
+Q 63.36 534.24 72 534.24 
+z
+" clip-path="url(#p298874b32a)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 46.8 34.56 
+L 104.4 34.56 
+" clip-path="url(#p298874b32a)" style="fill: none; stroke: #007f78; stroke-width: 5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 72 226.08 
+L 298.8 226.08 
+" clip-path="url(#p298874b32a)" style="fill: none; stroke: #487da8; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 388.8 226.08 
+L 658.8 226.08 
+" clip-path="url(#p298874b32a)" style="fill: none; stroke: #007f78; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 752.4 204.48 
+L 1069.2 204.48 
+" clip-path="url(#p298874b32a)" style="fill: none; stroke: #007f78; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 752.4 330.48 
+L 1069.2 330.48 
+" clip-path="url(#p298874b32a)" style="fill: none; stroke: #a46512; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 79.2 460.08 
+L 1065.6 460.08 
+" clip-path="url(#p298874b32a)" style="fill: none; stroke: #007f78; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203549" x="46.8" y="79.794141" transform="rotate(-0 46.8 79.794141)">The last seat is decided under a database lock.</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="46.8" y="117.196875" transform="rotate(-0 46.8 117.196875)">Illustrative example: one seat remaining, many simultaneous hold requests.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="46.8" y="626.4" transform="rotate(-0 46.8 626.4)">FLIGHT BOOKING SYSTEM  /  PROJECT 3</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526579" x="1105.2" y="626.4" transform="rotate(-0 1105.2 626.4)">03 / CONCURRENCY</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #487da8" x="185.4" y="255.928289" transform="rotate(-0 185.4 255.928289)">Concurrent travelers</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="185.4" y="288.875125" transform="rotate(-0 185.4 288.875125)">Each requests the last seat</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007f78" x="523.8" y="255.928289" transform="rotate(-0 523.8 255.928289)">Inventory row lock</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="523.8" y="290.107781" transform="rotate(-0 523.8 290.107781)">SELECT ... FOR UPDATE</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007f78" x="910.8" y="229.144289" transform="rotate(-0 910.8 229.144289)">First transaction</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="910.8" y="257.051125" transform="rotate(-0 910.8 257.051125)">Rechecks availability; commits hold</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a46512" x="910.8" y="355.144289" transform="rotate(-0 910.8 355.144289)">Waiting transactions</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="910.8" y="383.693156" transform="rotate(-0 910.8 383.693156)">See the hold; return HTTP 409</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007f78" x="572.4" y="485.523703" transform="rotate(-0 572.4 485.523703)">Available = capacity − seats sold − active, unexpired holds</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="572.4" y="512.651125" transform="rotate(-0 572.4 512.651125)">Hold, book and cancel lock inventory in the same flight-ID order.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="54" y="590.437266" transform="rotate(-0 54 590.437266)">Search is a snapshot. Only a committed hold reserves seats. The system tracks seat quantities, not numbered seats.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p298874b32a">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>
