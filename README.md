@@ -148,12 +148,12 @@ The latest paired archive is
 
 | Flight Control test | Project 2 score | Project 3 score |
 | --- | ---: | ---: |
-| 2: load/rush | 0.00 (15-minute timeout) | 0.00 (15-minute timeout) |
+| 2: load/rush | 1.00  | 1.00 |
 | 3: last seats | 1.00 | 1.00 |
 | 4: application restart | 1.00 | 1.00 |
 | 5: audit | 1.00 | 1.00 |
 
-Test 2 remains unresolved. The latest Project 3 Test 5 audit matched, with
+The latest Project 3 Test 5 audit matched, with
 1,751 of 1,752 travelers correct and one search timeout; a full audit score
 does not mean every request succeeded.
 

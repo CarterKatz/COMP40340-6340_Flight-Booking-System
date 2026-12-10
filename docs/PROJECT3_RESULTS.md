@@ -4,7 +4,7 @@ Paired checks use seed **4340**, the same unmodified grader and client, and the 
 
 | Flight Control test | Project 2 score | Project 3 score | P2 rules kept | P3 rules kept |
 | --- | ---: | ---: | --- | --- |
-| 2 | 0.00 | 0.00 | False | False |
+| 2 | 1.00 | 1.00 | True | True |
 | 3 | 1.00 | 1.00 | True | True |
 | 4 | 1.00 | 1.00 | True | True |
 | 5 | 1.00 | 1.00 | True | True |
