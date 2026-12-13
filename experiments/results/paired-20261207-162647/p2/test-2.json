@@ -1,0 +1,114 @@
+{
+  "score": 0.5,
+  "gates_ok": true,
+  "gates": [],
+  "steps": [
+    {
+      "rate": 5,
+      "travelers": 149,
+      "correct": 1.0,
+      "p95_server_ms": 22.2,
+      "passed": true
+    },
+    {
+      "rate": 10,
+      "travelers": 305,
+      "correct": 1.0,
+      "p95_server_ms": 19.7,
+      "passed": true
+    },
+    {
+      "rate": 20,
+      "travelers": 567,
+      "correct": 1.0,
+      "p95_server_ms": 20.1,
+      "passed": true
+    },
+    {
+      "rate": 30,
+      "travelers": 870,
+      "correct": 0.764,
+      "p95_server_ms": 97.5,
+      "passed": false
+    },
+    {
+      "rate": 40,
+      "travelers": 1200,
+      "correct": 0.362,
+      "p95_server_ms": 115.5,
+      "passed": false
+    }
+  ],
+  "flight_mismatches": [],
+  "summary": "highest passing step 20/s",
+  "travelers": 3091,
+  "travelers_ok": 2120,
+  "failed_because": {
+    "search answered timeout": 746,
+    "hold got no answer (timeout)": 156,
+    "booking got no answer": 65,
+    "took longer than 5 s": 3,
+    "offered without enough seats": 1
+  },
+  "not_started": 0,
+  "ops": {
+    "book": {
+      "n": 669,
+      "codes": {
+        "402": 52,
+        "201": 552,
+        "timeout": 65
+      },
+      "p95_rtt_ms": 2098.4,
+      "p95_server_ms": 61.5
+    },
+    "cancel": {
+      "n": 48,
+      "codes": {
+        "200": 42,
+        "timeout": 6
+      },
+      "p95_rtt_ms": 2094.0,
+      "p95_server_ms": 12.1
+    },
+    "hold": {
+      "n": 945,
+      "codes": {
+        "201": 788,
+        "timeout": 156,
+        "409": 1
+      },
+      "p95_rtt_ms": 2121.7,
+      "p95_server_ms": 68.3
+    },
+    "replay": {
+      "n": 65,
+      "codes": {
+        "410": 4,
+        "201": 56,
+        "402": 5
+      },
+      "p95_rtt_ms": 16.2,
+      "p95_server_ms": 6.4
+    },
+    "search": {
+      "n": 3091,
+      "codes": {
+        "200": 2345,
+        "timeout": 746
+      },
+      "p95_rtt_ms": 2133.6,
+      "p95_server_ms": 5.7
+    }
+  },
+  "violations": {
+    "offered without enough seats": {
+      "count": 2,
+      "examples": [
+        "FC368-20270822: 16 of 20 seats were already sold 5 s before this search, and it was offered for 5",
+        "FC368-20270822: 16 of 20 seats were already sold 5 s before this search, and it was offered for 5"
+      ]
+    }
+  },
+  "duration_s": 168.0
+}

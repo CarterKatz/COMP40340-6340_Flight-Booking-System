@@ -1,0 +1,107 @@
+name: flight-replication-lab
+
+x-catalog: &catalog
+  image: postgres:17
+  command: ["postgres", "-c", "jit=off"]
+  environment: &database-env
+    POSTGRES_USER: airline
+    POSTGRES_PASSWORD: airline
+    POSTGRES_DB: airline
+  healthcheck: &database-health
+    test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U airline -d airline"]
+    interval: 2s
+    timeout: 3s
+    retries: 60
+  cpus: 1
+  mem_limit: 512m
+
+services:
+  primary:
+    build:
+      context: .
+      dockerfile: Dockerfile.replication
+    environment:
+      <<: *database-env
+      REPLICATION_PASSWORD: replica-dev-key
+    command: ["postgres", "-c", "listen_addresses=*", "-c", "wal_level=replica",
+              "-c", "max_wal_senders=10", "-c", "wal_keep_size=256MB",
+              "-c", "synchronous_commit=remote_apply", "-c", "jit=off",
+              "-c", "cluster_name=project3_booking_primary"]
+    ports: ["127.0.0.1:55443:5432"]
+    volumes: ["booking_primary:/var/lib/postgresql/data"]
+    healthcheck: *database-health
+    cpus: 1
+    mem_limit: 512m
+    # Deliberately no restart policy: a fenced primary must stay stopped.
+  standby:
+    build:
+      context: .
+      dockerfile: Dockerfile.replication
+    entrypoint: ["/opt/flight-replication/standby.sh"]
+    environment:
+      <<: *database-env
+      PGDATA: /var/lib/postgresql/data
+      REPLICATION_PASSWORD: replica-dev-key
+    ports: ["127.0.0.1:55444:5432"]
+    volumes: ["booking_standby:/var/lib/postgresql/data"]
+    depends_on:
+      primary: {condition: service_healthy}
+    healthcheck: *database-health
+    cpus: 1
+    mem_limit: 512m
+  catalog1:
+    <<: *catalog
+    ports: ["127.0.0.1:55445:5432"]
+    volumes: ["catalog_node1:/var/lib/postgresql/data"]
+  catalog2:
+    <<: *catalog
+    ports: ["127.0.0.1:55446:5432"]
+    volumes: ["catalog_node2:/var/lib/postgresql/data"]
+  sync-ready:
+    build:
+      context: .
+      dockerfile: Dockerfile.catalog
+    entrypoint: ["python", "-m", "app.replication_setup"]
+    environment:
+      PRIMARY_DATABASE_URL: postgresql://airline:airline@primary:5432/airline
+      STANDBY_DATABASE_URL: postgresql://airline:airline@standby:5432/airline
+    depends_on:
+      primary: {condition: service_healthy}
+      standby: {condition: service_healthy}
+  catalog-setup:
+    build:
+      context: .
+      dockerfile: Dockerfile.catalog
+    environment:
+      BOOKING_DATABASE_URL: postgresql://airline:airline@primary:5432/airline
+      CATALOG_NODE1_URL: postgresql://airline:airline@catalog1:5432/airline
+      CATALOG_NODE2_URL: postgresql://airline:airline@catalog2:5432/airline
+      CATALOG_LAYOUT: split
+      CATALOG_YEARS: '2027'
+      CATALOG_OUTPUT: /catalog
+    volumes: ["./data/project3/replication-catalog:/catalog"]
+    depends_on:
+      sync-ready: {condition: service_completed_successfully}
+      catalog1: {condition: service_healthy}
+      catalog2: {condition: service_healthy}
+  app:
+    build: .
+    ports: ["127.0.0.1:18081:8080"]
+    environment:
+      DATABASE_URL: 'host=primary,standby port=5432,5432 dbname=airline user=airline password=airline target_session_attrs=read-write connect_timeout=2'
+      API_KEY: dev-key
+      DATABASE_POOL_TIMEOUT: '6'
+      RESTART_STATE_FILE: /runtime/restart-until
+    volumes: ["app_runtime:/runtime"]
+    restart: always
+    depends_on:
+      catalog-setup: {condition: service_completed_successfully}
+    cpus: 1
+    mem_limit: 512m
+
+volumes:
+  booking_primary:
+  booking_standby:
+  catalog_node1:
+  catalog_node2:
+  app_runtime:

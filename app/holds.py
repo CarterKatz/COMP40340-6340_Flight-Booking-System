@@ -29,7 +29,7 @@ def load_legs(conn, itinerary_id: str) -> list[dict]:
         """
         SELECT flight_id, origin, destination,
                scheduled_departure, scheduled_arrival, base_fare_cents
-        FROM flights
+        FROM catalog_flights
         WHERE flight_id = ANY(%s)
         """,
         (flight_ids,),
@@ -68,13 +68,13 @@ def seat_counts(conn, flight_ids: list[str]) -> list[dict]:
         """
         SELECT f.flight_id, f.capacity, f.seats_sold,
                COALESCE(SUM(h.passengers), 0)::int AS seats_held
-        FROM flights f
+        FROM flight_inventory f
         LEFT JOIN hold_legs hl ON hl.flight_id = f.flight_id
         LEFT JOIN holds h ON h.hold_id = hl.hold_id
                          AND h.status = 'active'
                          AND h.expires_at > clock_timestamp()
         WHERE f.flight_id = ANY(%s)
-        GROUP BY f.flight_id
+        GROUP BY f.flight_id, f.capacity, f.seats_sold
         """,
         (flight_ids,),
     ).fetchall()
@@ -90,7 +90,7 @@ def create_hold(body: HoldRequest):
         flight_ids = [leg["flight_id"] for leg in legs]
 
         conn.execute(
-            "SELECT flight_id FROM flights WHERE flight_id = ANY(%s) "
+            "SELECT flight_id FROM flight_inventory WHERE flight_id = ANY(%s) "
             "ORDER BY flight_id FOR UPDATE",
             (flight_ids,),
         )

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T14:34:30.171738</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #f7f9fc"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 64.8 329.04 
+L 284.4 329.04 
+Q 293.04 329.04 293.04 320.4 
+L 293.04 237.6 
+Q 293.04 228.96 284.4 228.96 
+L 64.8 228.96 
+Q 56.16 228.96 56.16 237.6 
+L 56.16 320.4 
+Q 56.16 329.04 64.8 329.04 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 367.2 329.04 
+L 586.8 329.04 
+Q 595.44 329.04 595.44 320.4 
+L 595.44 237.6 
+Q 595.44 228.96 586.8 228.96 
+L 367.2 228.96 
+Q 358.56 228.96 358.56 237.6 
+L 358.56 320.4 
+Q 358.56 329.04 367.2 329.04 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 687.6 343.44 
+L 1076.4 343.44 
+Q 1085.04 343.44 1085.04 334.8 
+L 1085.04 223.2 
+Q 1085.04 214.56 1076.4 214.56 
+L 687.6 214.56 
+Q 678.96 214.56 678.96 223.2 
+L 678.96 334.8 
+Q 678.96 343.44 687.6 343.44 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 295.038589 279.36 
+Q 325.080854 279.36 352.887051 279.36 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 345.287051 275.56 
+L 352.887051 279.36 
+L 345.287051 283.16 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #487da8; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 598.163203 279.36 
+Q 636.480883 279.36 672.562495 279.36 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 664.962495 275.56 
+L 672.562495 279.36 
+L 664.962495 283.16 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #487da8; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 360 532.8 
+L 568.8 532.8 
+Q 577.44 532.8 577.44 524.16 
+L 577.44 443.52 
+Q 577.44 434.88 568.8 434.88 
+L 360 434.88 
+Q 351.36 434.88 351.36 443.52 
+L 351.36 524.16 
+Q 351.36 532.8 360 532.8 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 622.8 532.8 
+L 831.6 532.8 
+Q 840.24 532.8 840.24 524.16 
+L 840.24 443.52 
+Q 840.24 434.88 831.6 434.88 
+L 622.8 434.88 
+Q 614.16 434.88 614.16 443.52 
+L 614.16 524.16 
+Q 614.16 532.8 622.8 532.8 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 885.6 532.8 
+L 1090.8 532.8 
+Q 1099.44 532.8 1099.44 524.16 
+L 1099.44 443.52 
+Q 1099.44 434.88 1090.8 434.88 
+L 885.6 434.88 
+Q 876.96 434.88 876.96 443.52 
+L 876.96 524.16 
+Q 876.96 532.8 885.6 532.8 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 754.082281 346.172948 
+Q 610.198114 389.160563 468.456438 431.508076 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 476.826185 432.973456 
+L 468.456438 431.508076 
+L 474.65059 425.691507 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #487da8; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 819.334644 346.963909 
+Q 773.999776 389.160208 730.301691 429.833042 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 738.453816 427.436617 
+L 730.301691 429.833042 
+L 733.275825 421.873487 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #487da8; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 993.6 347.601995 
+Q 993.6 389.162222 993.6 428.486381 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #007f78; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 997.4 420.886381 
+L 993.6 428.486381 
+L 989.8 420.886381 
+z
+" clip-path="url(#p7034ae7368)" style="fill: #007f78; stroke: #007f78; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 46.8 34.56 
+L 104.4 34.56 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #007f78; stroke-width: 5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 72 240.48 
+L 277.2 240.48 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #487da8; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 374.4 240.48 
+L 579.6 240.48 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #487da8; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 694.8 226.08 
+L 1069.2 226.08 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #007f78; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 367.2 446.4 
+L 561.6 446.4 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #487da8; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 630 446.4 
+L 824.4 446.4 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #487da8; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 892.8 446.4 
+L 1083.6 446.4 
+" clip-path="url(#p7034ae7368)" style="fill: none; stroke: #007f78; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203549" x="46.8" y="79.794141" transform="rotate(-0 46.8 79.794141)">Split the schedule. Keep booking writes together.</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="46.8" y="117.196875" transform="rotate(-0 46.8 117.196875)">Read-only catalog shards share flight IDs with local inventory.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="46.8" y="626.4" transform="rotate(-0 46.8 626.4)">FLIGHT BOOKING SYSTEM  /  PROJECT 3</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526579" x="1105.2" y="626.4" transform="rotate(-0 1105.2 626.4)">01 / ARCHITECTURE</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #487da8" x="174.6" y="270.328289" transform="rotate(-0 174.6 270.328289)">UI / Flight Control</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="174.6" y="303.059656" transform="rotate(-0 174.6 303.059656)">HTTP requests</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #487da8" x="477" y="270.328289" transform="rotate(-0 477 270.328289)">FastAPI airline</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="477" y="304.631375" transform="rotate(-0 477 304.631375)">search · hold · book · cancel</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007f78" x="882" y="266.296289" transform="rotate(-0 882 266.296289)">Booking primary</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #203549" transform="translate(785.046719 299.523125)">inventory · holds · bookings</text>
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #203549" transform="translate(771.433906 319.123125)">passengers · idempotency keys</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #487da8" x="464.4" y="475.470689" transform="rotate(-0 464.4 475.470689)">Catalog node 1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="464.4" y="507.661525" transform="rotate(-0 464.4 507.661525)">Schedule partition A</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #487da8" x="727.2" y="475.470689" transform="rotate(-0 727.2 475.470689)">Catalog node 2</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="727.2" y="507.661525" transform="rotate(-0 727.2 507.661525)">Schedule partition B</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007f78" x="988.2" y="474.95108" transform="rotate(-0 988.2 474.95108)">Booking standby</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="988.2" y="507.661525" transform="rotate(-0 988.2 507.661525)">Physical database copy</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #487da8" x="532.8" y="388.8" transform="rotate(-0 532.8 388.8)">postgres_fdw: schedule reads</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #007f78" transform="translate(929.740156 386.156445)">Synchronous WAL</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #007f78" transform="translate(943.316016 401.76)">remote_apply</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="54" y="590.437266" transform="rotate(-0 54 590.437266)">A two-leg reservation commits in one database transaction. Catalog writes are outside booking traffic.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7034ae7368">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

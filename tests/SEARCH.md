@@ -1,5 +1,10 @@
 # Search verification
 
+For Project 3's physical single/split catalog checks, see
+[CATALOG_NODES.md](../docs/CATALOG_NODES.md) and
+[CATALOG_VALIDATION.md](../docs/CATALOG_VALIDATION.md). The timings below record
+the earlier Project 2 milestone.
+
 See [the design and results](../docs/SEARCH_DESIGN.md) for architecture,
 contribution boundaries, performance findings, and the code review guide.
 

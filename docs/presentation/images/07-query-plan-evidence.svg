@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T14:34:32.137371</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #f7f9fc"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 72 314.64 
+L 367.2 314.64 
+Q 375.84 314.64 375.84 306 
+L 375.84 216 
+Q 375.84 207.36 367.2 207.36 
+L 72 207.36 
+Q 63.36 207.36 63.36 216 
+L 63.36 306 
+Q 63.36 314.64 72 314.64 
+z
+" clip-path="url(#pf9e0967f2a)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 464.4 271.44 
+L 752.4 271.44 
+Q 761.04 271.44 761.04 262.8 
+L 761.04 194.4 
+Q 761.04 185.76 752.4 185.76 
+L 464.4 185.76 
+Q 455.76 185.76 455.76 194.4 
+L 455.76 262.8 
+Q 455.76 271.44 464.4 271.44 
+z
+" clip-path="url(#pf9e0967f2a)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 464.4 393.84 
+L 752.4 393.84 
+Q 761.04 393.84 761.04 385.2 
+L 761.04 316.8 
+Q 761.04 308.16 752.4 308.16 
+L 464.4 308.16 
+Q 455.76 308.16 455.76 316.8 
+L 455.76 385.2 
+Q 455.76 393.84 464.4 393.84 
+z
+" clip-path="url(#pf9e0967f2a)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 379.924146 249.290244 
+Q 415.802002 239.039428 449.529826 229.402907 
+" clip-path="url(#pf9e0967f2a)" style="fill: none; stroke: #007f78; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 441.178304 227.836996 
+L 449.529826 229.402907 
+L 443.266184 235.144578 
+z
+" clip-path="url(#pf9e0967f2a)" style="fill: #007f78; stroke: #007f78; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 379.469641 282.157668 
+Q 415.800711 315.720657 450.48931 347.766315 
+" clip-path="url(#pf9e0967f2a)" style="fill: none; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 447.485411 339.817945 
+L 450.48931 347.766315 
+L 442.328275 345.400412 
+z
+" clip-path="url(#pf9e0967f2a)" style="fill: #487da8; stroke: #487da8; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 72 535.68 
+L 1058.4 535.68 
+Q 1067.04 535.68 1067.04 527.04 
+L 1067.04 451.44 
+Q 1067.04 442.8 1058.4 442.8 
+L 72 442.8 
+Q 63.36 442.8 63.36 451.44 
+L 63.36 527.04 
+Q 63.36 535.68 72 535.68 
+z
+" clip-path="url(#pf9e0967f2a)" style="fill: #ffffff; stroke: #d7e1e9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 46.8 34.56 
+L 104.4 34.56 
+" clip-path="url(#pf9e0967f2a)" style="fill: none; stroke: #007f78; stroke-width: 5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 79.2 218.88 
+L 360 218.88 
+" clip-path="url(#pf9e0967f2a)" style="fill: none; stroke: #487da8; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 471.6 197.28 
+L 745.2 197.28 
+" clip-path="url(#pf9e0967f2a)" style="fill: none; stroke: #007f78; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 471.6 319.68 
+L 745.2 319.68 
+" clip-path="url(#pf9e0967f2a)" style="fill: none; stroke: #487da8; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 79.2 454.32 
+L 1051.2 454.32 
+" clip-path="url(#pf9e0967f2a)" style="fill: none; stroke: #007f78; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203549" x="46.8" y="79.794141" transform="rotate(-0 46.8 79.794141)">The plan pushes filters down, but visits both nodes.</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="46.8" y="117.196875" transform="rotate(-0 46.8 117.196875)">Actual EXPLAIN (ANALYZE, BUFFERS, VERBOSE, FORMAT JSON) · split layout · BOI → JFK.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="46.8" y="626.4" transform="rotate(-0 46.8 626.4)">FLIGHT BOOKING SYSTEM  /  PROJECT 3</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526579" x="1105.2" y="626.4" transform="rotate(-0 1105.2 626.4)">07 / QUERY PLAN</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #487da8" x="219.6" y="251.320289" transform="rotate(-0 219.6 251.320289)">Coordinator</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #203549" transform="translate(122.863281 276.987125)">Foreign Scan + remote SQL</text>
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #203549" transform="translate(144.062344 297.393219)">BOI / local date filters</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007f78" x="608.4" y="221.684484" transform="rotate(-0 608.4 221.684484)">Catalog node 1</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="608.4" y="249.656437" transform="rotate(-0 608.4 249.656437)">Bitmap Index Scan: catalog_origin_date</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #487da8" x="608.4" y="344.084484" transform="rotate(-0 608.4 344.084484)">Catalog node 2</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="608.4" y="372.056438" transform="rotate(-0 608.4 372.056438)">Index Scan: catalog_origin_departure</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f78" x="795.6" y="231.84" transform="rotate(-0 795.6 231.84)">0.095 ms</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #487da8" x="795.6" y="354.24" transform="rotate(-0 795.6 354.24)">0.068 ms</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007f78" x="565.2" y="482.875313" transform="rotate(-0 565.2 482.875313)">Full coordinator probe: 22.402 ms</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203549" x="565.2" y="512.003125" transform="rotate(-0 565.2 512.003125)">Node timings above are separate diagnostic queries, not components to add or HTTP percentiles.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="54" y="585.397266" transform="rotate(-0 54 585.397266)">Remote SQL also bounds second-leg departure times. Local inventory is joined before ranking.</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526579" x="54" y="609.817852" transform="rotate(-0 54 609.817852)">Source: catalog-20261207-155026/2-split.json · full unabridged plans included in this package.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf9e0967f2a">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

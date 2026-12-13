@@ -12,7 +12,7 @@ router = APIRouter()
 
 def airport_exists(conn, code: str) -> bool:
     row = conn.execute(
-        "SELECT EXISTS (SELECT 1 FROM flights WHERE origin = %s) AS found",
+        "SELECT EXISTS (SELECT 1 FROM catalog_flights WHERE origin = %s) AS found",
         (code,),
     ).fetchone()
     return row["found"]

@@ -1,0 +1,54 @@
+{
+  "score": 1.0,
+  "gates_ok": true,
+  "gates": [],
+  "mismatches": [],
+  "ledger": {
+    "bookings_confirmed": 457,
+    "bookings_cancelled": 87,
+    "seats_sold": 840,
+    "revenue_cents": 19238400
+  },
+  "summary": "everything matches",
+  "travelers": 1792,
+  "travelers_ok": 1792,
+  "failed_because": {},
+  "not_started": 0,
+  "ops": {
+    "book": {
+      "n": 716,
+      "codes": {
+        "402": 98,
+        "201": 618
+      },
+      "p95_rtt_ms": 37.8,
+      "p95_server_ms": 13.3
+    },
+    "cancel": {
+      "n": 87,
+      "codes": {
+        "200": 87
+      },
+      "p95_rtt_ms": 29.7,
+      "p95_server_ms": 12.0
+    },
+    "hold": {
+      "n": 868,
+      "codes": {
+        "201": 868
+      },
+      "p95_rtt_ms": 33.0,
+      "p95_server_ms": 13.1
+    },
+    "search": {
+      "n": 1792,
+      "codes": {
+        "200": 1792
+      },
+      "p95_rtt_ms": 30.9,
+      "p95_server_ms": 4.5
+    }
+  },
+  "violations": {},
+  "duration_s": 277.9
+}

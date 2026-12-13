@@ -1,0 +1,188 @@
+{
+  "review_commit": "51d131e",
+  "metrics": {
+    "catalog": {
+      "single": {
+        "requests": 576,
+        "throughput": 97.11956029857524,
+        "http_p95_ms": 68.53319999936502,
+        "round_throughput": [
+          96.47881470939053,
+          89.88266660417297,
+          102.34042968182479,
+          94.9233884197658,
+          106.08907061452491,
+          94.72590811796134
+        ]
+      },
+      "split": {
+        "requests": 576,
+        "throughput": 72.62449256473556,
+        "http_p95_ms": 89.31300000404008,
+        "round_throughput": [
+          73.75454502770846,
+          74.39915705754666,
+          76.35720760738751,
+          73.02071087957992,
+          71.50339994954622,
+          67.38170825253285
+        ]
+      }
+    },
+    "flightcontrol": {
+      "seed": 4340,
+      "p2_scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "p3_scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rush_steps": "not available: test 2 stopped at the 15-minute limit"
+    },
+    "recovery": [
+      {
+        "project": "flight-recovery-20261208171259-ec67baca-1",
+        "recovery_seconds": 4.921999999991385,
+        "acknowledged": 160,
+        "lost": 0
+      },
+      {
+        "project": "flight-recovery-20261208171503-2baafa38-2",
+        "recovery_seconds": 4.967999999993481,
+        "acknowledged": 160,
+        "lost": 0
+      },
+      {
+        "project": "flight-recovery-20261208171701-4c40cbf7-3",
+        "recovery_seconds": 6.172000000005937,
+        "acknowledged": 156,
+        "lost": 0
+      }
+    ]
+  },
+  "audit_p2": {
+    "score": 1.0,
+    "gates_ok": true,
+    "gates": [],
+    "mismatches": [],
+    "ledger": {
+      "bookings_confirmed": 505,
+      "bookings_cancelled": 82,
+      "seats_sold": 923,
+      "revenue_cents": 21203600
+    },
+    "summary": "everything matches",
+    "travelers": 1785,
+    "travelers_ok": 1785,
+    "failed_because": {},
+    "not_started": 0,
+    "ops": {
+      "book": {
+        "n": 775,
+        "codes": {
+          "402": 82,
+          "201": 693
+        },
+        "p95_rtt_ms": 79.0,
+        "p95_server_ms": 26.6
+      },
+      "cancel": {
+        "n": 82,
+        "codes": {
+          "200": 82
+        },
+        "p95_rtt_ms": 56.6,
+        "p95_server_ms": 15.6
+      },
+      "hold": {
+        "n": 905,
+        "codes": {
+          "201": 905
+        },
+        "p95_rtt_ms": 65.9,
+        "p95_server_ms": 22.3
+      },
+      "search": {
+        "n": 1785,
+        "codes": {
+          "200": 1785
+        },
+        "p95_rtt_ms": 74.3,
+        "p95_server_ms": 10.5
+      }
+    },
+    "violations": {},
+    "duration_s": 276.6
+  },
+  "audit_p3": {
+    "score": 1.0,
+    "gates_ok": true,
+    "gates": [],
+    "mismatches": [],
+    "ledger": {
+      "bookings_confirmed": 544,
+      "bookings_cancelled": 87,
+      "seats_sold": 1003,
+      "revenue_cents": 22706600
+    },
+    "summary": "everything matches",
+    "travelers": 1752,
+    "travelers_ok": 1751,
+    "failed_because": {
+      "search answered timeout": 1
+    },
+    "not_started": 0,
+    "ops": {
+      "book": {
+        "n": 794,
+        "codes": {
+          "201": 725,
+          "402": 69
+        },
+        "p95_rtt_ms": 176.2,
+        "p95_server_ms": 55.8
+      },
+      "cancel": {
+        "n": 87,
+        "codes": {
+          "200": 87
+        },
+        "p95_rtt_ms": 239.6,
+        "p95_server_ms": 21.4
+      },
+      "hold": {
+        "n": 914,
+        "codes": {
+          "201": 914
+        },
+        "p95_rtt_ms": 161.1,
+        "p95_server_ms": 60.8
+      },
+      "search": {
+        "n": 1752,
+        "codes": {
+          "200": 1751,
+          "timeout": 1
+        },
+        "p95_rtt_ms": 424.5,
+        "p95_server_ms": 272.7
+      }
+    },
+    "violations": {},
+    "duration_s": 278.5
+  },
+  "pre_failure_acknowledged": [
+    74,
+    74,
+    76
+  ],
+  "source_paired": "experiments\\results\\paired-20261208-203245",
+  "source_recovery": "experiments\\results\\recovery-20261208-171255",
+  "source_catalog": "experiments\\results\\catalog-20261207-155026"
+}

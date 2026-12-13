@@ -1,0 +1,34 @@
+Ethan McCabe — Project 3 work effort
+DRAFT: Review this statement against the final merged commits before uploading.
+
+My Project 2 responsibility was Test 5, the audit of bookings, cancellations,
+duplicate requests, expired holds and reported seat totals. I continued that
+work in Project 3 by checking that the new database layout preserved those
+behaviors and the team's existing reservation code.
+
+My work included separating static flight data from authoritative booking
+inventory, preparing single-node and two-node catalog configurations, and
+checking that connecting itineraries could cross catalog nodes. I helped set up
+repeatable experiments using the original 2027 catalog plus an additional year,
+identical saved searches, raw JSON timings and actual query plans. The measured
+two-node setup was slower for this workload, which we retained and explained
+rather than presenting an assumed speedup.
+
+I also worked on the Project 3 integration and verification: preserving a pinned
+Project 2 baseline; preparing same-seed Flight Control runs; integrating a
+synchronous booking standby; and preparing an isolated failover experiment with
+an external ledger of acknowledged bookings. The restart path was corrected to
+preserve the required downtime across an abrupt process exit. Startup commands,
+experiment instructions, charts and an API sequence diagram were documented.
+The existing team UI was retained and checked through search, hold, booking and
+cancellation; I did not build a replacement frontend.
+
+AI tools assisted with design analysis, code, test scripts and documentation. I
+provided the assignment requirements and earlier results, selected the direction
+of the work, and ran the Docker-enabled terminal commands needed for the local
+experiments. The initial transactional booking implementation and frontend were
+team work that I built on; this statement does not claim that I wrote the whole
+system independently.
+
+Before submission, update this draft to reflect the final accepted implementation
+and completed experiments, and remove any work replaced by a teammate's version.

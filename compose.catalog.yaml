@@ -1,0 +1,64 @@
+name: flight-catalog-lab
+
+x-postgres: &postgres
+  image: postgres:17
+  # Short selective FDW queries must not pay repeated LLVM compilation costs.
+  # Apply identically to single and split layouts; record this in experiments.
+  command: ["postgres", "-c", "jit=off"]
+  environment:
+    POSTGRES_USER: airline
+    POSTGRES_PASSWORD: airline
+    POSTGRES_DB: airline
+  healthcheck:
+    test: ["CMD-SHELL", "pg_isready -U airline -d airline"]
+    interval: 2s
+    timeout: 3s
+    retries: 30
+  cpus: 1
+  mem_limit: 512m
+
+services:
+  db:
+    <<: *postgres
+    ports: ["127.0.0.1:55433:5432"]
+    volumes: ["catalog_booking:/var/lib/postgresql/data"]
+  catalog1:
+    <<: *postgres
+    ports: ["127.0.0.1:55434:5432"]
+    volumes: ["catalog_node1:/var/lib/postgresql/data"]
+  catalog2:
+    <<: *postgres
+    ports: ["127.0.0.1:55435:5432"]
+    volumes: ["catalog_node2:/var/lib/postgresql/data"]
+  catalog-setup:
+    build:
+      context: .
+      dockerfile: Dockerfile.catalog
+    environment:
+      BOOKING_DATABASE_URL: postgresql://airline:airline@db:5432/airline
+      CATALOG_NODE1_URL: postgresql://airline:airline@catalog1:5432/airline
+      CATALOG_NODE2_URL: postgresql://airline:airline@catalog2:5432/airline
+      CATALOG_LAYOUT: ${CATALOG_LAYOUT:-split}
+      CATALOG_YEARS: ${CATALOG_YEARS:-2027,2028}
+      CATALOG_OUTPUT: /catalog
+    volumes: ["./data/project3/catalog:/catalog"]
+    depends_on:
+      db: {condition: service_healthy}
+      catalog1: {condition: service_healthy}
+      catalog2: {condition: service_healthy}
+  app:
+    build: .
+    restart: always
+    ports: ["127.0.0.1:18080:8080"]
+    environment:
+      DATABASE_URL: postgresql://airline:airline@db:5432/airline
+      API_KEY: dev-key
+    cpus: 1
+    mem_limit: 512m
+    depends_on:
+      catalog-setup: {condition: service_completed_successfully}
+
+volumes:
+  catalog_booking:
+  catalog_node1:
+  catalog_node2:

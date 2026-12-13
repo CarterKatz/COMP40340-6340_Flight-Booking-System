@@ -1,0 +1,20 @@
+{
+  "api": "http://127.0.0.1:18080",
+  "booking_id": "b_223172b6860f74ac",
+  "passenger": "Demo Traveler",
+  "search": true,
+  "held": true,
+  "booked": true,
+  "cancelled": true,
+  "cleanup": "only own cancelled booking and its dependent records",
+  "screenshots": [
+    "ui-search.jpg",
+    "ui-booked.jpg",
+    "ui-cancelled.jpg"
+  ],
+  "remaining_state_after_cleanup": {
+    "bookings": 0,
+    "holds": 0,
+    "seats_sold": 0
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "project": "flight-recovery-20261208171701-4c40cbf7-3",
+  "seed": 4340,
+  "initial_replication": {
+    "primary": {
+      "recovery": false,
+      "cluster": "project3_booking_primary",
+      "synchronous_commit": "remote_apply",
+      "synchronous_standby_names": "FIRST 1 (booking_standby)",
+      "fsync": "on",
+      "full_page_writes": "on",
+      "system_identifier": "7717091750049972263"
+    },
+    "standby": {
+      "recovery": true,
+      "cluster": "project3_booking_standby",
+      "system_identifier": "7717091750049972263"
+    },
+    "replicas": [
+      {
+        "application_name": "booking_standby",
+        "state": "streaming",
+        "sync_state": "sync",
+        "flush_lsn": "0/55A4DC8",
+        "replay_lsn": "0/55A4DC8"
+      }
+    ]
+  },
+  "implementation": {
+    "label": "p3",
+    "application": {
+      "commit": "cdfe4770e3120d9a30a5f493fa2d2cae6ca16645",
+      "dirty": false,
+      "source_sha256": "1eeeccdfa5ffd1b10cb3d289b075b0b26ac6ee67f78ae88c4cba58f82ce112af"
+    },
+    "postgres_version": "PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "catalog": {
+      "rows": 175224,
+      "files": [
+        {
+          "name": "flights-2027.csv",
+          "rows": 175224,
+          "year": 2027,
+          "sha256": "7b2f6f20a73458eb225822d843319bdbd16fb2dd2440af4058df4074e0f4aea8"
+        }
+      ],
+      "years": [
+        2027
+      ],
+      "layout": "split",
+      "origins": [
+        [
+          "BOI",
+          "BOS",
+          "LAS",
+          "MSP",
+          "PDX",
+          "PHX",
+          "SFO",
+          "SLC"
+        ],
+        [
+          "ATL",
+          "DEN",
+          "DFW",
+          "JFK",
+          "LAX",
+          "ORD",
+          "SEA"
+        ]
+      ],
+      "node_rows": [
+        54236,
+        120988
+      ],
+      "fingerprint": "bb15923e812cace12cb5847f117943b0ee2a4ac4fdefe80aa0f405383a9ea0b2"
+    },
+    "client": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "python": "3.12.16",
+      "httpx": "0.28.1",
+      "psycopg": "3.3.6",
+      "container": false
+    },
+    "grader_sha256": "c2f9b5d86ad8d68d4a5d38bd77c85fc0ade784d3da6f9ac0b1ba1a072b18b45e"
+  },
+  "catalog": {
+    "rows": 175224,
+    "files": [
+      {
+        "name": "flights-2027.csv",
+        "rows": 175224,
+        "year": 2027,
+        "sha256": "7b2f6f20a73458eb225822d843319bdbd16fb2dd2440af4058df4074e0f4aea8"
+      }
+    ],
+    "years": [
+      2027
+    ],
+    "layout": "split",
+    "origins": [
+      [
+        "BOI",
+        "BOS",
+        "LAS",
+        "MSP",
+        "PDX",
+        "PHX",
+        "SFO",
+        "SLC"
+      ],
+      [
+        "ATL",
+        "DEN",
+        "DFW",
+        "JFK",
+        "LAX",
+        "ORD",
+        "SEA"
+      ]
+    ],
+    "node_rows": [
+      54236,
+      120988
+    ],
+    "fingerprint": "bb15923e812cace12cb5847f117943b0ee2a4ac4fdefe80aa0f405383a9ea0b2"
+  },
+  "rate": 5,
+  "workers": 4,
+  "promotion_method": "manual pg_promote after Docker SIGKILL and inspected fencing",
+  "times": {
+    "failure_started": 115085.359,
+    "primary_stopped": 115086.359,
+    "promotion_completed": 115086.734
+  },
+  "errors": [],
+  "replication_before_failure": {
+    "primary": {
+      "recovery": false,
+      "cluster": "project3_booking_primary",
+      "synchronous_commit": "remote_apply",
+      "synchronous_standby_names": "FIRST 1 (booking_standby)",
+      "fsync": "on",
+      "full_page_writes": "on",
+      "system_identifier": "7717091750049972263"
+    },
+    "standby": {
+      "recovery": true,
+      "cluster": "project3_booking_standby",
+      "system_identifier": "7717091750049972263"
+    },
+    "replicas": [
+      {
+        "application_name": "booking_standby",
+        "state": "streaming",
+        "sync_state": "sync",
+        "flush_lsn": "0/55EF108",
+        "replay_lsn": "0/55EF108"
+      }
+    ]
+  },
+  "primary_fenced": true,
+  "fenced_container": {
+    "state": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 137,
+      "Error": "",
+      "StartedAt": "2026-12-09T00:17:18.379109689Z",
+      "FinishedAt": "2026-12-09T00:18:24.129496333Z",
+      "Health": {
+        "Status": "unhealthy",
+        "FailingStreak": 0,
+        "Log": [
+          {
+            "Start": "2026-12-09T00:18:12.245608997Z",
+            "End": "2026-12-09T00:18:12.708852243Z",
+            "ExitCode": 0,
+            "Output": "127.0.0.1:5432 - accepting connections\n"
+          },
+          {
+            "Start": "2026-12-09T00:18:14.711134463Z",
+            "End": "2026-12-09T00:18:15.284879241Z",
+            "ExitCode": 0,
+            "Output": "127.0.0.1:5432 - accepting connections\n"
+          },
+          {
+            "Start": "2026-12-09T00:18:17.287709254Z",
+            "End": "2026-12-09T00:18:17.677482957Z",
+            "ExitCode": 0,
+            "Output": "127.0.0.1:5432 - accepting connections\n"
+          },
+          {
+            "Start": "2026-12-09T00:18:19.679193145Z",
+            "End": "2026-12-09T00:18:19.857237754Z",
+            "ExitCode": 0,
+            "Output": "127.0.0.1:5432 - accepting connections\n"
+          },
+          {
+            "Start": "2026-12-09T00:18:21.858519023Z",
+            "End": "2026-12-09T00:18:22.194615521Z",
+            "ExitCode": 0,
+            "Output": "127.0.0.1:5432 - accepting connections\n"
+          }
+        ]
+      }
+    },
+    "restart_policy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    }
+  },
+  "promoted_settings": {
+    "synchronous_commit": "on",
+    "synchronous_standby_names": "",
+    "fsync": "on",
+    "full_page_writes": "on"
+  },
+  "recovery_seconds": 6.172000000005937,
+  "first_new_booking_after_promotion": 115091.531,
+  "reconciliation": {
+    "acknowledged_unique": 156,
+    "lost_confirmed": [],
+    "changed_confirmed": [],
+    "unknown_resolved_confirmed": [],
+    "unknown_resolved_failed": [],
+    "unresolved": []
+  },
+  "ledger_sha256": "e03b855f7a96f8caadf8b99cd58401bd462ea0319deb8077e8536cc27f682cf3",
+  "completed_utc": "2026-12-09T00:18:46.528527+00:00",
+  "passed": true
+}
